@@ -1,0 +1,383 @@
+⚠️  Only 4999 transactions available, processing 4999
+⚠️  API Quota limit: Only 2180 transactions remaining
+   Limiting processing to 2180 transactions
+======================================================================
+🚀 FlagRight Final Working Implementation - RATE LIMITED
+======================================================================
+Processing 2180 transaction(s) from 4999 available
+Using 2 parallel workers (Rate limit: 3 RPS)
+API Quota remaining: 2180
+======================================================================
+📋 Processing [1/2180]: 0031555d-c861-4855-b76b-9e37b14581b8
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,000,000
+📋 Processing [2/2180]: 00463f6a-0620-44c3-a795-8de0293c134f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 330,000
+   ✅ User 85215229100 ready (429)
+   ✅ User 81235068206 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [3/2180]: 004abd3f-dd5c-44c3-b333-39f1d971a5bd
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 105,000
+
+📊 Progress: 1/2180 | Success: 0 | Failed: 1 | Rate: 1.4/s | ETA: 1608s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [4/2180]: 004b206f-ecd0-47e8-beab-3aec955ad234
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 155,000
+
+📊 Progress: 2/2180 | Success: 0 | Failed: 2 | Rate: 2.7/s | ETA: 806s
+   ✅ User 82214329872 ready (429)
+   ✅ User 85281657613 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [5/2180]: 005d633a-a46d-4d35-9045-e236c2f0032f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 503,000
+
+📊 Progress: 3/2180 | Success: 0 | Failed: 3 | Rate: 2.0/s | ETA: 1065s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [6/2180]: 006916b9-7503-45b4-b4cb-e1dedc40e3ad
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,190,000
+
+📊 Progress: 4/2180 | Success: 0 | Failed: 4 | Rate: 2.7/s | ETA: 809s
+   ✅ User 87727851601 ready (429)
+   ✅ User 81344314137 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [7/2180]: 00713c83-98d4-4d8c-bb80-80e203dcb218
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,750,000
+
+📊 Progress: 5/2180 | Success: 0 | Failed: 5 | Rate: 2.3/s | ETA: 944s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [8/2180]: 007c82d0-c9e6-4940-9139-a00fe574e767
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 103,000
+
+📊 Progress: 6/2180 | Success: 0 | Failed: 6 | Rate: 2.8/s | ETA: 788s
+   ✅ User 89691612645 ready (429)
+   ✅ User 81376502168 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [9/2180]: 00848f3b-9af5-4778-8335-8cafb18453e5
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,220,000
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [10/2180]: 0086540c-d09a-41d0-a398-9fc102332893
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 200,000
+
+📊 Progress: 7/2180 | Success: 0 | Failed: 7 | Rate: 2.4/s | ETA: 901s
+
+📊 Progress: 8/2180 | Success: 0 | Failed: 8 | Rate: 2.8/s | ETA: 788s
+   ✅ User 85600110428 ready (429)
+   ✅ User 81397019950 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [11/2180]: 008bc897-3fa9-472d-9f2f-d9bc9ede71d0
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 9/2180 | Success: 0 | Failed: 9 | Rate: 2.5/s | ETA: 870s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [12/2180]: 00bfec0e-adda-4525-b0d2-daf9760ee223
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,550,000
+
+📊 Progress: 10/2180 | Success: 0 | Failed: 10 | Rate: 2.8/s | ETA: 784s
+   ✅ User 82333080857 ready (429)
+   ✅ User 82350434636 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [13/2180]: 00e2a6b5-04ff-4c53-b33d-c4587d32a991
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 4,630,000
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [14/2180]: 00e384d6-b9d2-46e1-9020-6bc7167b0698
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 180,000
+
+📊 Progress: 11/2180 | Success: 0 | Failed: 11 | Rate: 2.5/s | ETA: 861s
+
+📊 Progress: 12/2180 | Success: 0 | Failed: 12 | Rate: 2.7/s | ETA: 789s
+   ✅ User 81341571453 ready (429)
+   ✅ User 85814544445 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [15/2180]: 00ea3927-3b3a-4806-a079-721a97cdee86
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 13/2180 | Success: 0 | Failed: 13 | Rate: 2.6/s | ETA: 845s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [16/2180]: 00f441b5-b07a-49d1-8b25-95d5f19e3e92
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,000,000
+
+📊 Progress: 14/2180 | Success: 0 | Failed: 14 | Rate: 2.8/s | ETA: 785s
+   ✅ User 81240999947 ready (429)
+   ✅ User 81395625944 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [17/2180]: 00f78893-a385-40fa-9af1-5d549f4785ff
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 2,010,000
+
+📊 Progress: 15/2180 | Success: 0 | Failed: 15 | Rate: 2.6/s | ETA: 837s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [18/2180]: 00f97f90-2423-4908-a07d-8a144ee7eb92
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 360,000
+
+📊 Progress: 16/2180 | Success: 0 | Failed: 16 | Rate: 2.8/s | ETA: 785s
+   ✅ User 82264871390 ready (429)
+   ✅ User 81993960818 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [19/2180]: 0110bd43-798a-4901-94ad-3ae8b2891690
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 170,000
+
+📊 Progress: 17/2180 | Success: 0 | Failed: 17 | Rate: 2.6/s | ETA: 826s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [20/2180]: 0111cd34-409f-4bdd-9e2d-01ce5df214ae
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 18/2180 | Success: 0 | Failed: 18 | Rate: 2.8/s | ETA: 780s
+   ✅ User 85298928877 ready (429)
+   ✅ User 85797947279 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [21/2180]: 011f2230-e642-4174-a40c-533ace99cdc4
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 100,000
+
+📊 Progress: 19/2180 | Success: 0 | Failed: 19 | Rate: 2.6/s | ETA: 817s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [22/2180]: 012a44fa-8f87-454a-aa8c-c0708c373dc8
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,000,000
+
+📊 Progress: 20/2180 | Success: 0 | Failed: 20 | Rate: 2.8/s | ETA: 782s
+   ✅ User 81340949979 ready (429)
+   ✅ User 81343614704 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [23/2180]: 012c4063-b9f2-415a-b283-8716cf28f1c0
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 900,000
+
+📊 Progress: 21/2180 | Success: 0 | Failed: 21 | Rate: 2.7/s | ETA: 812s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [24/2180]: 0132aaee-f3d2-4b12-bc78-ec2335901f29
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 105,000
+
+📊 Progress: 22/2180 | Success: 0 | Failed: 22 | Rate: 2.8/s | ETA: 780s
+   ✅ User 82288029857 ready (429)
+   ✅ User 82293101099 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [25/2180]: 0138a87e-44b0-4f23-8e62-75980a5391d1
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,500,000
+
+📊 Progress: 23/2180 | Success: 0 | Failed: 23 | Rate: 2.7/s | ETA: 809s
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [26/2180]: 0144ec45-09f6-4ea6-8fca-b308b2fc2f5f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 664,000
+
+📊 Progress: 24/2180 | Success: 0 | Failed: 24 | Rate: 2.8/s | ETA: 780s
+   ✅ User 81363272531 ready (429)
+   ✅ User 85245368382 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [27/2180]: 01469c1d-7e08-441d-9ecb-a280b730e682
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 505,000
+
+📊 Progress: 25/2180 | Success: 0 | Failed: 25 | Rate: 2.7/s | ETA: 802s
+   ✅ User 85243015288 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [28/2180]: 015f992e-d850-4763-9df8-e22ddbcc2dcd
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,490,000
+
+📊 Progress: 26/2180 | Success: 0 | Failed: 26 | Rate: 2.7/s | ETA: 794s
+   ✅ User 82266464457 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [29/2180]: 0163333d-66a6-4b12-b1e3-c04189676c88
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 827,000
+
+📊 Progress: 27/2180 | Success: 0 | Failed: 27 | Rate: 2.7/s | ETA: 797s
+   ✅ User 82299955531 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [30/2180]: 01921b7b-ddfd-43d6-af5c-a7c3c9c46de2
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 2,920,000
+
+📊 Progress: 28/2180 | Success: 0 | Failed: 28 | Rate: 2.7/s | ETA: 790s
+   ✅ User 85268288056 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [31/2180]: 01a19eab-4197-45f8-93e0-7fb8912e5fbc
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 250,000
+
+📊 Progress: 29/2180 | Success: 0 | Failed: 29 | Rate: 2.7/s | ETA: 794s
+   ✅ User 85256708042 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [32/2180]: 01a272ff-2342-4440-ab95-dad0ba28f947
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 105,000
+
+📊 Progress: 30/2180 | Success: 0 | Failed: 30 | Rate: 2.6/s | ETA: 835s
+   ✅ User 85394471964 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [33/2180]: 01b08772-defc-4b40-8127-b2a222ddcaae
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 31/2180 | Success: 0 | Failed: 31 | Rate: 2.6/s | ETA: 835s
+   ✅ User 81548951797 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [34/2180]: 01be9f05-cf0b-4506-9c6f-25720e52dc8b
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 390,000
+
+📊 Progress: 32/2180 | Success: 0 | Failed: 32 | Rate: 2.6/s | ETA: 831s
+   ✅ User 87726667775 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [35/2180]: 01c8df05-807d-4e6f-9b86-5a8e14758977
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 33/2180 | Success: 0 | Failed: 33 | Rate: 2.6/s | ETA: 829s
+   ✅ User 85399811196 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [36/2180]: 01e03317-a49b-4d31-8b72-2d701bf6b822
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 300,000
+
+📊 Progress: 34/2180 | Success: 0 | Failed: 34 | Rate: 2.6/s | ETA: 824s
+   ✅ User 87726667775 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [37/2180]: 01e6d889-96c2-4cb8-add6-c5a2a0840cbf
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,005,000
+
+📊 Progress: 35/2180 | Success: 0 | Failed: 35 | Rate: 2.6/s | ETA: 823s
+   ✅ User 82395837733 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [38/2180]: 01ee1e75-6310-48d3-a2b1-039e48afb660
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,460,000
+
+📊 Progress: 36/2180 | Success: 0 | Failed: 36 | Rate: 2.6/s | ETA: 818s
+   ✅ User 82346708545 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [39/2180]: 01f53e61-d867-4f76-804c-48734a6ca204
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 200,000
+
+📊 Progress: 37/2180 | Success: 0 | Failed: 37 | Rate: 2.6/s | ETA: 816s
+   ✅ User 82238198637 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [40/2180]: 01fcdf47-739d-4397-afb2-a057a0f82a5a
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 20,000
+
+📊 Progress: 38/2180 | Success: 0 | Failed: 38 | Rate: 2.6/s | ETA: 811s
+   ✅ User 85601928437 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [41/2180]: 02130f42-0c97-4ea5-9ff3-19e1d09c2987
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 39/2180 | Success: 0 | Failed: 39 | Rate: 2.6/s | ETA: 810s
+   ✅ User 82156579853 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [42/2180]: 02399805-c521-4bca-abf9-99c56a92f241
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,233,000
+
+📊 Progress: 40/2180 | Success: 0 | Failed: 40 | Rate: 2.7/s | ETA: 805s
+   ✅ User 82192058765 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [43/2180]: 023b5f32-a4a2-4f94-8dd9-9420d3c70b7b
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 55,000
+
+📊 Progress: 41/2180 | Success: 0 | Failed: 41 | Rate: 2.7/s | ETA: 807s
+   ✅ User 82155147471 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [44/2180]: 024f7577-f8c8-4f7f-a741-6180ca5032cc
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 42/2180 | Success: 0 | Failed: 42 | Rate: 2.7/s | ETA: 801s
+   ✅ User 81244949761 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [45/2180]: 0256f6a1-b3f8-4c34-b73e-0a980fcd35fc
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 3,000,000
+
+📊 Progress: 43/2180 | Success: 0 | Failed: 43 | Rate: 2.7/s | ETA: 803s
+   ✅ User 82261249162 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [46/2180]: 02595cd8-35b2-4ca9-b54e-231b020115d3
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 605,000
+
+📊 Progress: 44/2180 | Success: 0 | Failed: 44 | Rate: 2.7/s | ETA: 796s
+   ✅ User 85216326407 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [47/2180]: 025bf6a3-27f2-4218-be4c-965d191c7d57
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 350,000
+
+📊 Progress: 45/2180 | Success: 0 | Failed: 45 | Rate: 2.7/s | ETA: 798s
+   ✅ User 85210244441 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [48/2180]: 028aa939-162e-4dbe-bce2-16878b6be348
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 710,000
+
+📊 Progress: 46/2180 | Success: 0 | Failed: 46 | Rate: 2.7/s | ETA: 792s
+   ✅ User 82376016686 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [49/2180]: 028d3565-0fb7-4da1-a7e1-832d9f93bfd5
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 605,000
+
+📊 Progress: 47/2180 | Success: 0 | Failed: 47 | Rate: 2.7/s | ETA: 796s
+   ✅ User 81243639539 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [50/2180]: 0293126c-5c91-4680-b9c6-70f5734d76d7
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 1,500,000
+
+📊 Progress: 48/2180 | Success: 0 | Failed: 48 | Rate: 2.7/s | ETA: 790s
+   ✅ User 81216151414 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [51/2180]: 02a1732a-4ec7-4d64-9e3d-cef7d839f322
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 589,500
+
+📊 Progress: 49/2180 | Success: 0 | Failed: 49 | Rate: 2.7/s | ETA: 793s
+   ✅ User 81932365553 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [52/2180]: 02a5809a-b61e-4d98-85f5-db866b100a71
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 355,000
+
+📊 Progress: 50/2180 | Success: 0 | Failed: 50 | Rate: 2.7/s | ETA: 789s
+   ✅ User 81649033134 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [53/2180]: 02a5df8c-dab1-4260-9be6-f6d6717fb1cb
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 150,000
+
+📊 Progress: 51/2180 | Success: 0 | Failed: 51 | Rate: 2.7/s | ETA: 793s
+   ✅ User 87772091141 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}
+📋 Processing [54/2180]: 02c05802-a009-4900-bb03-c1bc9cb9479c
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,505,000
+
+📊 Progress: 52/2180 | Success: 0 | Failed: 52 | Rate: 2.7/s | ETA: 785s
+   ✅ User 82347544472 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Limit Exceeded"}

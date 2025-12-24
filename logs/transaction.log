@@ -1,0 +1,722 @@
+======================================================================
+🚀 FlagRight Final Working Implementation - PARALLEL PROCESSING
+======================================================================
+Processing 100 transaction(s) from 4999 available
+Using 10 parallel workers
+======================================================================
+📋 Processing [1/100]: 0031555d-c861-4855-b76b-9e37b14581b8
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,000,000
+📋 Processing [2/100]: 00463f6a-0620-44c3-a795-8de0293c134f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 330,000
+📋 Processing [3/100]: 004abd3f-dd5c-44c3-b333-39f1d971a5bd
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 105,000
+📋 Processing [4/100]: 004b206f-ecd0-47e8-beab-3aec955ad234
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 155,000
+📋 Processing [5/100]: 005d633a-a46d-4d35-9045-e236c2f0032f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 503,000
+📋 Processing [6/100]: 006916b9-7503-45b4-b4cb-e1dedc40e3ad
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,190,000
+📋 Processing [7/100]: 00713c83-98d4-4d8c-bb80-80e203dcb218
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,750,000
+📋 Processing [8/100]: 007c82d0-c9e6-4940-9139-a00fe574e767
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 103,000
+📋 Processing [9/100]: 00848f3b-9af5-4778-8335-8cafb18453e5
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,220,000
+📋 Processing [10/100]: 0086540c-d09a-41d0-a398-9fc102332893
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 200,000
+   ✅ User 81397019950 ready (200)
+   ✅ User 85281657613 ready (200)
+   ✅ User 85215229100 ready (200)
+   ✅ User 87727851601 ready (200)
+   ✅ User 81376502168 ready (200)
+   ✅ User 82214329872 ready (200)
+   ✅ User 81235068206 ready (200)
+   ✅ User 89691612645 ready (200)
+   ✅ User 81344314137 ready (200)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [11/100]: 008bc897-3fa9-472d-9f2f-d9bc9ede71d0
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 1/100 | Success: 1 | Failed: 0 | Rate: 0.2/s | ETA: 421s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [12/100]: 00bfec0e-adda-4525-b0d2-daf9760ee223
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,550,000
+
+📊 Progress: 2/100 | Success: 2 | Failed: 0 | Rate: 0.5/s | ETA: 211s
+   ✅ User 85600110428 ready (200)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [13/100]: 00e2a6b5-04ff-4c53-b33d-c4587d32a991
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 4,630,000
+
+📊 Progress: 3/100 | Success: 3 | Failed: 0 | Rate: 0.7/s | ETA: 145s
+   ✅ User 82333080857 ready (200)
+   ✅ User 85814544445 ready (200)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [14/100]: 00e384d6-b9d2-46e1-9020-6bc7167b0698
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 180,000
+
+📊 Progress: 4/100 | Success: 4 | Failed: 0 | Rate: 0.8/s | ETA: 124s
+   ✅ User 82350434636 ready (200)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [15/100]: 00ea3927-3b3a-4806-a079-721a97cdee86
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 5/100 | Success: 4 | Failed: 1 | Rate: 1.0/s | ETA: 99s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [16/100]: 00f441b5-b07a-49d1-8b25-95d5f19e3e92
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,000,000
+
+📊 Progress: 6/100 | Success: 4 | Failed: 2 | Rate: 1.1/s | ETA: 82s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [17/100]: 00f78893-a385-40fa-9af1-5d549f4785ff
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 2,010,000
+
+📊 Progress: 7/100 | Success: 4 | Failed: 3 | Rate: 1.3/s | ETA: 72s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [18/100]: 00f97f90-2423-4908-a07d-8a144ee7eb92
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 360,000
+
+📊 Progress: 8/100 | Success: 4 | Failed: 4 | Rate: 1.5/s | ETA: 63s
+   ✅ User 81341571453 ready (429)
+   ✅ User 81240999947 ready (429)
+   ✅ User 81395625944 ready (429)
+   ✅ User 82264871390 ready (429)
+   ✅ User 81993960818 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [19/100]: 0110bd43-798a-4901-94ad-3ae8b2891690
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 170,000
+
+📊 Progress: 9/100 | Success: 4 | Failed: 5 | Rate: 1.5/s | ETA: 59s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [20/100]: 0111cd34-409f-4bdd-9e2d-01ce5df214ae
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 10/100 | Success: 4 | Failed: 6 | Rate: 1.7/s | ETA: 54s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [21/100]: 011f2230-e642-4174-a40c-533ace99cdc4
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 100,000
+
+📊 Progress: 11/100 | Success: 4 | Failed: 7 | Rate: 1.8/s | ETA: 49s
+   ✅ User 85298928877 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [22/100]: 012a44fa-8f87-454a-aa8c-c0708c373dc8
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,000,000
+
+📊 Progress: 12/100 | Success: 4 | Failed: 8 | Rate: 1.9/s | ETA: 45s
+   ✅ User 85797947279 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [23/100]: 012c4063-b9f2-415a-b283-8716cf28f1c0
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 900,000
+
+📊 Progress: 13/100 | Success: 4 | Failed: 9 | Rate: 2.1/s | ETA: 42s
+   ✅ User 81340949979 ready (429)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [24/100]: 0132aaee-f3d2-4b12-bc78-ec2335901f29
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 105,000
+
+📊 Progress: 14/100 | Success: 5 | Failed: 9 | Rate: 2.2/s | ETA: 39s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [25/100]: 0138a87e-44b0-4f23-8e62-75980a5391d1
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,500,000
+
+📊 Progress: 15/100 | Success: 5 | Failed: 10 | Rate: 2.3/s | ETA: 36s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [26/100]: 0144ec45-09f6-4ea6-8fca-b308b2fc2f5f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 664,000
+
+📊 Progress: 16/100 | Success: 6 | Failed: 10 | Rate: 2.5/s | ETA: 34s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [27/100]: 01469c1d-7e08-441d-9ecb-a280b730e682
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 505,000
+
+📊 Progress: 17/100 | Success: 6 | Failed: 11 | Rate: 2.6/s | ETA: 32s
+   ✅ User 82288029857 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [28/100]: 015f992e-d850-4763-9df8-e22ddbcc2dcd
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,490,000
+
+📊 Progress: 18/100 | Success: 6 | Failed: 12 | Rate: 2.7/s | ETA: 30s
+   ✅ User 82293101099 ready (429)
+   ✅ User 81363272531 ready (429)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [29/100]: 0163333d-66a6-4b12-b1e3-c04189676c88
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 827,000
+
+📊 Progress: 19/100 | Success: 7 | Failed: 12 | Rate: 2.8/s | ETA: 29s
+   ✅ User 85245368382 ready (429)
+   ✅ User 85243015288 ready (429)
+   ✅ User 82266464457 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [30/100]: 01921b7b-ddfd-43d6-af5c-a7c3c9c46de2
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 2,920,000
+
+📊 Progress: 20/100 | Success: 7 | Failed: 13 | Rate: 2.9/s | ETA: 28s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [31/100]: 01a19eab-4197-45f8-93e0-7fb8912e5fbc
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 250,000
+
+📊 Progress: 21/100 | Success: 7 | Failed: 14 | Rate: 3.0/s | ETA: 26s
+   ✅ User 81343614704 ready (429)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [32/100]: 01a272ff-2342-4440-ab95-dad0ba28f947
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 105,000
+
+📊 Progress: 22/100 | Success: 8 | Failed: 14 | Rate: 3.1/s | ETA: 25s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [33/100]: 01b08772-defc-4b40-8127-b2a222ddcaae
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 23/100 | Success: 8 | Failed: 15 | Rate: 3.3/s | ETA: 24s
+   ✅ User 82299955531 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [34/100]: 01be9f05-cf0b-4506-9c6f-25720e52dc8b
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 390,000
+
+📊 Progress: 24/100 | Success: 8 | Failed: 16 | Rate: 3.4/s | ETA: 22s
+   ✅ User 85268288056 ready (200)
+   ✅ User 85256708042 ready (200)
+   ✅ User 85394471964 ready (200)
+   ✅ User 81548951797 ready (200)
+   ✅ User 87726667775 ready (200)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [35/100]: 01c8df05-807d-4e6f-9b86-5a8e14758977
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 25/100 | Success: 8 | Failed: 17 | Rate: 3.2/s | ETA: 23s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [36/100]: 01e03317-a49b-4d31-8b72-2d701bf6b822
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 300,000
+
+📊 Progress: 26/100 | Success: 8 | Failed: 18 | Rate: 3.3/s | ETA: 22s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [37/100]: 01e6d889-96c2-4cb8-add6-c5a2a0840cbf
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,005,000
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [38/100]: 01ee1e75-6310-48d3-a2b1-039e48afb660
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,460,000
+
+📊 Progress: 27/100 | Success: 8 | Failed: 19 | Rate: 3.4/s | ETA: 22s
+
+📊 Progress: 28/100 | Success: 8 | Failed: 20 | Rate: 3.5/s | ETA: 20s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [39/100]: 01f53e61-d867-4f76-804c-48734a6ca204
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 200,000
+
+📊 Progress: 29/100 | Success: 8 | Failed: 21 | Rate: 3.6/s | ETA: 20s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [40/100]: 01fcdf47-739d-4397-afb2-a057a0f82a5a
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 20,000
+
+📊 Progress: 30/100 | Success: 9 | Failed: 21 | Rate: 3.7/s | ETA: 19s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [41/100]: 02130f42-0c97-4ea5-9ff3-19e1d09c2987
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 31/100 | Success: 10 | Failed: 21 | Rate: 3.8/s | ETA: 18s
+   ✅ User 85399811196 ready (429)
+   ✅ User 87726667775 ready (429)
+   ✅ User 82238198637 ready (429)
+   ✅ User 82395837733 ready (429)
+   ✅ User 82346708545 ready (429)
+   ✅ User 82156579853 ready (429)
+   ✅ User 85601928437 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [42/100]: 02399805-c521-4bca-abf9-99c56a92f241
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,233,000
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [43/100]: 023b5f32-a4a2-4f94-8dd9-9420d3c70b7b
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 55,000
+
+📊 Progress: 32/100 | Success: 10 | Failed: 22 | Rate: 3.8/s | ETA: 18s
+
+📊 Progress: 33/100 | Success: 10 | Failed: 23 | Rate: 3.9/s | ETA: 17s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [44/100]: 024f7577-f8c8-4f7f-a741-6180ca5032cc
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 34/100 | Success: 10 | Failed: 24 | Rate: 4.0/s | ETA: 17s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [45/100]: 0256f6a1-b3f8-4c34-b73e-0a980fcd35fc
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 3,000,000
+
+📊 Progress: 35/100 | Success: 10 | Failed: 25 | Rate: 4.1/s | ETA: 16s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [46/100]: 02595cd8-35b2-4ca9-b54e-231b020115d3
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 605,000
+
+📊 Progress: 36/100 | Success: 10 | Failed: 26 | Rate: 4.2/s | ETA: 15s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [47/100]: 025bf6a3-27f2-4218-be4c-965d191c7d57
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 350,000
+
+📊 Progress: 37/100 | Success: 10 | Failed: 27 | Rate: 4.2/s | ETA: 15s
+   ✅ User 82192058765 ready (429)
+   ✅ User 82155147471 ready (429)
+   ✅ User 81244949761 ready (429)
+   ✅ User 82261249162 ready (429)
+   ✅ User 85216326407 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [48/100]: 028aa939-162e-4dbe-bce2-16878b6be348
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 710,000
+
+📊 Progress: 38/100 | Success: 10 | Failed: 28 | Rate: 4.3/s | ETA: 15s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [49/100]: 028d3565-0fb7-4da1-a7e1-832d9f93bfd5
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 605,000
+
+📊 Progress: 39/100 | Success: 11 | Failed: 28 | Rate: 4.3/s | ETA: 14s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [50/100]: 0293126c-5c91-4680-b9c6-70f5734d76d7
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 1,500,000
+
+📊 Progress: 40/100 | Success: 11 | Failed: 29 | Rate: 4.4/s | ETA: 14s
+   ✅ User 85210244441 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [51/100]: 02a1732a-4ec7-4d64-9e3d-cef7d839f322
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 589,500
+
+📊 Progress: 41/100 | Success: 11 | Failed: 30 | Rate: 4.5/s | ETA: 13s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [52/100]: 02a5809a-b61e-4d98-85f5-db866b100a71
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 355,000
+
+📊 Progress: 42/100 | Success: 11 | Failed: 31 | Rate: 4.6/s | ETA: 13s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [53/100]: 02a5df8c-dab1-4260-9be6-f6d6717fb1cb
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 150,000
+
+📊 Progress: 43/100 | Success: 11 | Failed: 32 | Rate: 4.7/s | ETA: 12s
+   ✅ User 82376016686 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [54/100]: 02c05802-a009-4900-bb03-c1bc9cb9479c
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,505,000
+
+📊 Progress: 44/100 | Success: 11 | Failed: 33 | Rate: 4.8/s | ETA: 12s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [55/100]: 02e40c27-514e-4787-a2be-21d07877672f
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 300,000
+
+📊 Progress: 45/100 | Success: 12 | Failed: 33 | Rate: 4.8/s | ETA: 11s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [56/100]: 02eeb58f-97ef-4e94-ad0d-3ad40a1f4616
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 3,500,000
+   ✅ User 81243639539 ready (429)
+
+📊 Progress: 46/100 | Success: 13 | Failed: 33 | Rate: 4.9/s | ETA: 11s
+   ✅ User 81216151414 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [57/100]: 02f05723-11c9-453c-bdc4-e94cb24f841a
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 455,000
+
+📊 Progress: 47/100 | Success: 13 | Failed: 34 | Rate: 5.0/s | ETA: 11s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [58/100]: 02f7e9b4-c368-47ef-90eb-1461bc984f37
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 5,000,000
+   ✅ User 81932365553 ready (429)
+
+📊 Progress: 48/100 | Success: 13 | Failed: 35 | Rate: 5.1/s | ETA: 10s
+   ✅ User 87772091141 ready (429)
+   ✅ User 82347544472 ready (429)
+   ✅ User 81649033134 ready (429)
+   ✅ User 85145854138 ready (429)
+   ✅ User 85211314289 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [59/100]: 030bcfc3-64fe-4bc3-ac16-604de7bb9b24
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 265,000
+
+📊 Progress: 49/100 | Success: 13 | Failed: 36 | Rate: 5.1/s | ETA: 10s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [60/100]: 030f3959-f01c-4f5e-9281-465ba20a657c
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 589,000
+
+📊 Progress: 50/100 | Success: 13 | Failed: 37 | Rate: 5.2/s | ETA: 10s
+   ✅ User 81216889171 ready (429)
+   ✅ User 85399811911 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [61/100]: 0318a030-cb28-4c56-81c9-c8f49ec4f19c
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 3,510,000
+
+📊 Progress: 51/100 | Success: 13 | Failed: 38 | Rate: 5.2/s | ETA: 9s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [62/100]: 032a320c-b3d6-4609-9c70-990a92858303
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 210,000
+
+📊 Progress: 52/100 | Success: 13 | Failed: 39 | Rate: 5.3/s | ETA: 9s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [63/100]: 032d30f5-cf5b-44a6-a83c-55295970ad9c
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 4,100,000
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [64/100]: 0338a51c-4bbf-4960-b406-33bee4adfae8
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 593,000
+
+📊 Progress: 53/100 | Success: 13 | Failed: 40 | Rate: 5.4/s | ETA: 9s
+
+📊 Progress: 54/100 | Success: 13 | Failed: 41 | Rate: 5.5/s | ETA: 8s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [65/100]: 0365ea9c-939d-47af-b21e-fdef9094ae88
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 305,000
+
+📊 Progress: 55/100 | Success: 13 | Failed: 42 | Rate: 5.6/s | ETA: 8s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [66/100]: 036818d3-4f3f-4f4b-ae88-b9b74d8a8e4e
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 3,705,000
+   ✅ User 81296677045 ready (429)
+
+📊 Progress: 56/100 | Success: 13 | Failed: 43 | Rate: 5.6/s | ETA: 8s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [67/100]: 0372d260-445c-4371-b39c-390b474dca02
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,480,000
+
+📊 Progress: 57/100 | Success: 13 | Failed: 44 | Rate: 5.7/s | ETA: 8s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [68/100]: 03744d3c-8ff8-4114-909f-cb5493d10887
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 2,000,000
+
+📊 Progress: 58/100 | Success: 13 | Failed: 45 | Rate: 5.8/s | ETA: 7s
+   ✅ User 85349938348 ready (429)
+   ✅ User 81929742502 ready (200)
+   ✅ User 82269387446 ready (200)
+   ✅ User 85241302594 ready (200)
+   ✅ User 87725795858 ready (200)
+   ✅ User 82319554529 ready (200)
+   ✅ User 81243454336 ready (200)
+   ✅ User 85213738764 ready (200)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [69/100]: 0376853a-8eb7-4ae8-881c-84f619210896
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 66,000
+
+📊 Progress: 59/100 | Success: 13 | Failed: 46 | Rate: 5.6/s | ETA: 7s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [70/100]: 0383bda5-ca5a-46e0-a093-9e9d7f644c13
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 4,000,000
+
+📊 Progress: 60/100 | Success: 13 | Failed: 47 | Rate: 5.7/s | ETA: 7s
+   ✅ User 82311155508 ready (200)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [71/100]: 03a5fe94-52b8-48a4-af46-9c6eb82658ed
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 1,500,000
+
+📊 Progress: 61/100 | Success: 13 | Failed: 48 | Rate: 5.7/s | ETA: 7s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [72/100]: 03ac3c67-1633-4d36-ba85-3a7dd6266478
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,000,000
+
+📊 Progress: 62/100 | Success: 13 | Failed: 49 | Rate: 5.8/s | ETA: 7s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [73/100]: 03b21362-f8f3-4b9f-8297-8d85a9f07c19
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 200,000
+
+📊 Progress: 63/100 | Success: 13 | Failed: 50 | Rate: 5.9/s | ETA: 6s
+   ✅ User 81268772020 ready (429)
+   ✅ User 83875777666 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [74/100]: 03c23306-d9c3-4bfd-98b2-64c3201b2d9c
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 121,000
+
+📊 Progress: 64/100 | Success: 13 | Failed: 51 | Rate: 5.9/s | ETA: 6s
+   ✅ User 81263320768 ready (429)
+   ✅ User 82340895572 ready (429)
+   ✅ User 85281657613 ready (429)
+   ✅ User 82293041663 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [75/100]: 03c493c3-f9aa-4968-9f3d-098d790348e2
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 352,000
+
+📊 Progress: 65/100 | Success: 13 | Failed: 52 | Rate: 5.8/s | ETA: 6s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [76/100]: 03cf7efb-b33f-4ce8-b525-2a302075333c
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 2,000,000
+
+📊 Progress: 66/100 | Success: 14 | Failed: 52 | Rate: 5.9/s | ETA: 6s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [77/100]: 03d7e797-e1a8-4615-9400-aaa0a96e1380
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 505,000
+
+📊 Progress: 67/100 | Success: 14 | Failed: 53 | Rate: 6.0/s | ETA: 6s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [78/100]: 03ea7b5a-2a42-4603-9b76-495129af6c06
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 600,000
+
+📊 Progress: 68/100 | Success: 15 | Failed: 53 | Rate: 6.0/s | ETA: 5s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [79/100]: 03f44031-08d8-41b2-ba6c-cea9d4da141a
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 10,000,000
+
+📊 Progress: 69/100 | Success: 15 | Failed: 54 | Rate: 6.1/s | ETA: 5s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [80/100]: 0432359f-c83b-4a06-8541-a29e37f48a03
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 590,000
+
+📊 Progress: 70/100 | Success: 15 | Failed: 55 | Rate: 6.2/s | ETA: 5s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [81/100]: 0433dd21-3f01-43d3-9a50-3ff404615e84
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 6,515,000
+
+📊 Progress: 71/100 | Success: 15 | Failed: 56 | Rate: 6.3/s | ETA: 5s
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [82/100]: 04372484-3fa9-4426-bffe-5278afb9012d
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 150,000
+
+📊 Progress: 72/100 | Success: 16 | Failed: 56 | Rate: 6.3/s | ETA: 4s
+   ✅ User 85166284861 ready (429)
+   🎉 SUCCESS! Risk Score: 90 (VERY_HIGH)
+📋 Processing [83/100]: 044584ab-89ff-44cf-b4c6-0a3201f5991d
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 505,000
+
+📊 Progress: 73/100 | Success: 17 | Failed: 56 | Rate: 6.4/s | ETA: 4s
+   ✅ User 81241311438 ready (429)
+   ✅ User 81311621238 ready (429)
+   ✅ User 82327999954 ready (429)
+   ✅ User 85245899385 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [84/100]: 044e78a8-b60f-48b3-bf54-8bdb812cfb9e
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 50,000
+
+📊 Progress: 74/100 | Success: 17 | Failed: 57 | Rate: 6.4/s | ETA: 4s
+   ✅ User 85256157250 ready (429)
+   ✅ User 85759609303 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [85/100]: 0450840b-b80c-4ff2-bfcc-431e16a515d3
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 75/100 | Success: 17 | Failed: 58 | Rate: 6.4/s | ETA: 4s
+   ✅ User 82296355774 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [86/100]: 048f0921-a8d0-4102-a3ad-b14164e9a1f9
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 485,000
+
+📊 Progress: 76/100 | Success: 17 | Failed: 59 | Rate: 6.5/s | ETA: 4s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [87/100]: 04994607-a81e-4afe-8976-7dff1622b3e9
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,835,000
+
+📊 Progress: 77/100 | Success: 17 | Failed: 60 | Rate: 6.5/s | ETA: 4s
+   ✅ User 85324605144 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [88/100]: 04a49cf1-4baf-4aed-915d-c82da5b7b3c9
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 600,000
+
+📊 Progress: 78/100 | Success: 17 | Failed: 61 | Rate: 6.6/s | ETA: 3s
+   ✅ User 81355826825 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [89/100]: 04af80f1-6f8c-4fd9-ae8a-2d6c2560b5d5
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,000,000
+
+📊 Progress: 79/100 | Success: 17 | Failed: 62 | Rate: 6.7/s | ETA: 3s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [90/100]: 04bbc92d-4034-485e-872e-a91d8a2f7ffc
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 810,000
+
+📊 Progress: 80/100 | Success: 17 | Failed: 63 | Rate: 6.7/s | ETA: 3s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [91/100]: 04bdba4f-e186-485f-ad3f-69d5fcdf1ee9
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 3,710,000
+
+📊 Progress: 81/100 | Success: 17 | Failed: 64 | Rate: 6.8/s | ETA: 3s
+   ✅ User 87726667775 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [92/100]: 04d406a2-6c70-4095-817f-f64a1ba94c31
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 3,107,000
+
+📊 Progress: 82/100 | Success: 17 | Failed: 65 | Rate: 6.8/s | ETA: 3s
+   ✅ User 82247285769 ready (429)
+   ✅ User 81284747811 ready (429)
+   ✅ User 81314664986 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [93/100]: 04e5d8a7-4368-4aed-9d48-350e37341efd
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 405,000
+
+📊 Progress: 83/100 | Success: 17 | Failed: 66 | Rate: 6.8/s | ETA: 2s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [94/100]: 04f2f77f-01fa-4e81-903e-b2152bf29695
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 275,000
+
+📊 Progress: 84/100 | Success: 17 | Failed: 67 | Rate: 6.9/s | ETA: 2s
+   ✅ User 85341687845 ready (429)
+   ✅ User 82311128619 ready (429)
+   ✅ User 82328397150 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [95/100]: 051b98b0-b5af-44b2-b44e-df76d3def2e2
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 500,000
+
+📊 Progress: 85/100 | Success: 17 | Failed: 68 | Rate: 6.9/s | ETA: 2s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [96/100]: 051de6b8-b7d1-444a-8ca5-c0afbf584009
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 1,310,000
+
+📊 Progress: 86/100 | Success: 17 | Failed: 69 | Rate: 6.9/s | ETA: 2s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [97/100]: 052b885e-1ddc-469e-981a-4f3858a698dd
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 233,000
+
+📊 Progress: 87/100 | Success: 17 | Failed: 70 | Rate: 7.0/s | ETA: 2s
+   ✅ User 82325352855 ready (429)
+   ✅ User 81803536816 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [98/100]: 052d9964-ec96-4e47-b74d-1c17dc535a26
+   Type: POSTING → WITHDRAWAL
+   Amount: IDR 410,000
+
+📊 Progress: 88/100 | Success: 17 | Failed: 71 | Rate: 7.1/s | ETA: 2s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [99/100]: 053137e9-b70e-4601-81f1-dd0fa62f5f4d
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 5,740,000
+
+📊 Progress: 89/100 | Success: 17 | Failed: 72 | Rate: 7.1/s | ETA: 2s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+📋 Processing [100/100]: 053cec05-979e-417b-8bd6-9bc5ad734ff3
+   Type: CASH_WITHDRAWAL → WITHDRAWAL
+   Amount: IDR 3,850,000
+
+📊 Progress: 90/100 | Success: 17 | Failed: 73 | Rate: 7.1/s | ETA: 1s
+   ✅ User 82287111973 ready (429)
+   ✅ User 85399392577 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 91/100 | Success: 17 | Failed: 74 | Rate: 7.2/s | ETA: 1s
+   ✅ User 82376016686 ready (429)
+   ✅ User 85705794514 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 92/100 | Success: 17 | Failed: 75 | Rate: 7.2/s | ETA: 1s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 93/100 | Success: 17 | Failed: 76 | Rate: 7.3/s | ETA: 1s
+   ✅ User 82291469400 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 94/100 | Success: 17 | Failed: 77 | Rate: 7.3/s | ETA: 1s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 95/100 | Success: 17 | Failed: 78 | Rate: 7.4/s | ETA: 1s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 96/100 | Success: 17 | Failed: 79 | Rate: 7.4/s | ETA: 1s
+   ✅ User 82152279295 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 97/100 | Success: 17 | Failed: 80 | Rate: 7.5/s | ETA: 0s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 98/100 | Success: 17 | Failed: 81 | Rate: 7.4/s | ETA: 0s
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 99/100 | Success: 17 | Failed: 82 | Rate: 7.5/s | ETA: 0s
+   ✅ User 82229360612 ready (429)
+   ❌ FAILED! Status: 429 - {"message":"Too Many Requests"}
+
+📊 Progress: 100/100 | Success: 17 | Failed: 83 | Rate: 7.3/s | ETA: 0s
+
+📄 Complete results saved to: responses/flagright_bulk_response_20251224_165027.json
+
+======================================================================
+PARALLEL PROCESSING SUMMARY
+======================================================================
+✅ Total Processed: 100
+✅ Successful: 17
+❌ Failed: 83
+📊 Success Rate: 17.0%
+⚡ Processing Time: 13.71 seconds
+🚀 Throughput: 7.29 transactions/second
+👥 Workers Used: 10
+
+🎯 RESULT: 17/100 transactions processed successfully!
+🚀 Parallel processing ready for production deployment

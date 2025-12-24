@@ -1,0 +1,355 @@
+{
+  "info": {
+    "name": "Flagright API Collection",
+    "description": "API collection for Flagright integration with BukuWarung EDC Adapter",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "patch": 0
+    }
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://sandbox.api.flagright.com",
+      "description": "Flagright API base URL"
+    },
+    {
+      "key": "api_key",
+      "value": "YOUR_API_KEY_HERE",
+      "description": "Flagright API Key"
+    }
+  ],
+  "auth": {
+    "type": "apikey",
+    "apikey": [
+      {
+        "key": "key",
+        "value": "x-api-key",
+        "type": "string"
+      },
+      {
+        "key": "value",
+        "value": "{{api_key}}",
+        "type": "string"
+      },
+      {
+        "key": "in",
+        "value": "header",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Transaction Management",
+      "item": [
+        {
+          "name": "Verify Transaction",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transactionId\": \"edc_{{$randomUUID}}\",\n  \"type\": \"TRANSFER\",\n  \"timestamp\": \"{{$isoTimestamp}}\",\n  \"userId\": \"usr_merchant_12345\",\n  \"amount\": {\n    \"value\": 1000000,\n    \"currency\": \"IDR\"\n  },\n  \"paymentMethod\": \"BANK_ACCOUNT\",\n  \"originUserId\": \"usr_sender_123\",\n  \"destinationUserId\": \"usr_receiver_456\",\n  \"originPaymentDetails\": {\n    \"type\": \"BANK_ACCOUNT\",\n    \"bankAccount\": {\n      \"accountNumber\": \"****1234\",\n      \"bankCode\": \"014\"\n    }\n  },\n  \"destinationPaymentDetails\": {\n    \"type\": \"BANK_ACCOUNT\",\n    \"bankAccount\": {\n      \"accountNumber\": \"****5678\",\n      \"bankCode\": \"002\"\n    }\n  },\n  \"metadata\": {\n    \"edcTerminalId\": \"TRM001\",\n    \"merchantId\": \"MRC12345\",\n    \"sessionId\": \"sess_{{$randomAlphaNumeric}}\",\n    \"switcherCode\": \"AJ\",\n    \"kycTier\": \"GOLD\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/transactions/verify",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                "verify"
+              ]
+            },
+            "description": "Real-time transaction verification for fraud and compliance screening"
+          },
+          "response": [
+            {
+              "name": "Success - Allow",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": ""
+                },
+                "url": {
+                  "raw": "{{base_url}}/transactions/verify",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "transactions",
+                    "verify"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [],
+              "body": "{\n  \"transactionId\": \"edc_20251222_abc123\",\n  \"status\": \"SUCCESSFUL\",\n  \"riskScore\": 0.12,\n  \"decision\": \"ALLOW\",\n  \"reasons\": [],\n  \"rulesTriggered\": [\n    {\n      \"ruleId\": \"rule_velocity_check\",\n      \"ruleName\": \"Daily Velocity Limit\",\n      \"ruleDescription\": \"Check daily transaction limits\",\n      \"score\": 0.1\n    }\n  ],\n  \"createdAt\": \"2025-12-22T10:30:00.150Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Transaction",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/transactions/:transactionId",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transactions",
+                ":transactionId"
+              ],
+              "variable": [
+                {
+                  "key": "transactionId",
+                  "value": "edc_20251222_abc123"
+                }
+              ]
+            },
+            "description": "Retrieve transaction details and status"
+          }
+        },
+        {
+          "name": "Create Transaction Event",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transactionId\": \"edc_20251222_abc123\",\n  \"status\": \"SUCCESSFUL\",\n  \"timestamp\": \"{{$isoTimestamp}}\",\n  \"metadata\": {\n    \"switcherResponse\": \"00\",\n    \"processingTime\": 250\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/transaction-events",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transaction-events"
+              ]
+            },
+            "description": "Update transaction lifecycle status"
+          }
+        },
+        {
+          "name": "Batch Verify Transactions",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"transactions\": [\n    {\n      \"transactionId\": \"edc_batch_001\",\n      \"type\": \"TRANSFER\",\n      \"timestamp\": \"{{$isoTimestamp}}\",\n      \"userId\": \"usr_merchant_001\",\n      \"amount\": {\n        \"value\": 500000,\n        \"currency\": \"IDR\"\n      },\n      \"paymentMethod\": \"BANK_ACCOUNT\"\n    },\n    {\n      \"transactionId\": \"edc_batch_002\",\n      \"type\": \"WITHDRAWAL\",\n      \"timestamp\": \"{{$isoTimestamp}}\",\n      \"userId\": \"usr_merchant_002\",\n      \"amount\": {\n        \"value\": 200000,\n        \"currency\": \"IDR\"\n      },\n      \"paymentMethod\": \"CASH\"\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/batch/transactions/verify",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "batch",
+                "transactions",
+                "verify"
+              ]
+            },
+            "description": "Bulk transaction verification for low-priority transactions"
+          }
+        }
+      ]
+    },
+    {
+      "name": "User Management",
+      "item": [
+        {
+          "name": "Create Business User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": \"usr_merchant_{{$randomInt}}\",\n  \"legalName\": \"PT BukuWarung Merchant\",\n  \"dateOfBirth\": \"1985-05-15\",\n  \"nationalId\": \"3174051234567890\",\n  \"phone\": \"+628123456789\",\n  \"address\": {\n    \"street\": \"Jl. Sudirman No. 123\",\n    \"city\": \"Jakarta\",\n    \"state\": \"DKI Jakarta\",\n    \"country\": \"ID\",\n    \"postalCode\": \"12190\"\n  },\n  \"userType\": \"BUSINESS\",\n  \"kycLevel\": \"GOLD\",\n  \"verificationStatus\": \"VERIFIED\",\n  \"businessDetails\": {\n    \"businessType\": \"MERCHANT\",\n    \"category\": \"RETAIL\",\n    \"registrationNumber\": \"1234567890123\"\n  },\n  \"metadata\": {\n    \"janusUserId\": \"janus_12345\",\n    \"kycProvider\": \"VIDA\",\n    \"livenessCheck\": \"PASSED\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/users/business",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "business"
+              ]
+            },
+            "description": "Create a business user for BukuAgen/BukuPay merchants"
+          }
+        },
+        {
+          "name": "Create Consumer User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": \"usr_consumer_{{$randomInt}}\",\n  \"legalName\": \"John Doe\",\n  \"dateOfBirth\": \"1990-03-20\",\n  \"nationalId\": \"3174032000000001\",\n  \"phone\": \"+628987654321\",\n  \"address\": {\n    \"street\": \"Jl. Thamrin No. 456\",\n    \"city\": \"Jakarta\",\n    \"state\": \"DKI Jakarta\",\n    \"country\": \"ID\",\n    \"postalCode\": \"10340\"\n  },\n  \"userType\": \"CONSUMER\",\n  \"kycLevel\": \"BASIC\",\n  \"verificationStatus\": \"PENDING\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/users/consumer",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "consumer"
+              ]
+            },
+            "description": "Create a consumer user"
+          }
+        },
+        {
+          "name": "Get User",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/users/:userId",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "usr_merchant_12345"
+                }
+              ]
+            },
+            "description": "Retrieve user details and status"
+          }
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-api-key",
+                "value": "{{api_key}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"kycLevel\": \"GOLD\",\n  \"verificationStatus\": \"VERIFIED\",\n  \"phone\": \"+628123456789\",\n  \"address\": {\n    \"street\": \"Updated Address 789\",\n    \"city\": \"Jakarta\",\n    \"state\": \"DKI Jakarta\",\n    \"country\": \"ID\",\n    \"postalCode\": \"12345\"\n  },\n  \"metadata\": {\n    \"livenessCheck\": \"PASSED\",\n    \"documentVerified\": true,\n    \"riskScore\": 85\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/users/:userId",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "usr_merchant_12345"
+                }
+              ]
+            },
+            "description": "Update user KYC status and details"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Webhooks",
+      "item": [
+        {
+          "name": "Test Webhook Endpoint",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "X-Flagright-Signature",
+                "value": "sha256=HMAC_SIGNATURE_HERE"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"eventType\": \"case.created\",\n  \"timestamp\": \"{{$isoTimestamp}}\",\n  \"data\": {\n    \"caseId\": \"case_12345\",\n    \"transactionId\": \"edc_20251222_abc123\",\n    \"userId\": \"usr_merchant_12345\",\n    \"status\": \"OPEN\",\n    \"priority\": \"HIGH\",\n    \"reason\": \"Suspicious velocity pattern\",\n    \"metadata\": {\n      \"ruleId\": \"rule_velocity_check\",\n      \"riskScore\": 0.85\n    }\n  }\n}"
+            },
+            "url": {
+              "raw": "https://your-webhook-endpoint.com/flagright/webhook",
+              "protocol": "https",\n              "host": [\n                "your-webhook-endpoint",\n                "com"\n              ],\n              "path": [\n                "flagright",\n                "webhook"\n              ]\n            },\n            "description": "Test webhook endpoint for Flagright events"\n          }\n        }\n      ]\n    },\n    {\n      "name": "Health Check",\n      "item": [\n        {\n          "name": "API Health Check",\n          "request": {\n            "method": "GET",\n            "header": [\n              {\n                "key": "x-api-key",\n                "value": "{{api_key}}"\n              }\n            ],\n            "url": {\n              "raw": "{{base_url}}/health",\n              "host": [\n                "{{base_url}}"\n              ],\n              "path": [\n                "health"\n              ]\n            },\n            "description": "Check API health and connectivity"\n          }\n        }\n      ]\n    }\n  ],\n  "event": [\n    {\n      "listen": "prerequest",\n      "script": {\n        "type": "text/javascript",\n        "exec": [\n          "// Set dynamic variables",\n          "pm.globals.set('timestamp', new Date().toISOString());",\n          "pm.globals.set('uuid', pm.variables.replaceIn('{{$randomUUID}}'));"\n        ]\n      }\n    },\n    {\n      "listen": "test",\n      "script": {\n        "type": "text/javascript",\n        "exec": [\n          "// Basic response validation",\n          "pm.test('Status code is 200', function () {",\n          "    pm.response.to.have.status(200);",\n          "});",\n          "",\n          "pm.test('Response time is less than 500ms', function () {",\n          "    pm.expect(pm.response.responseTime).to.be.below(500);",\n          "});",\n          "",\n          "pm.test('Content-Type is JSON', function () {",\n          "    pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json');",\n          "});"\n        ]\n      }\n    }\n  ]\n}

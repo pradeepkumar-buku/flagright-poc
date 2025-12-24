@@ -1,0 +1,161 @@
+{
+  "test_summary": {
+    "test_date": "2025-12-24T15:03:41.820598",
+    "test_type": "bulk_business_user_processing",
+    "total_users_processed": 1,
+    "successful_users": 1,
+    "failed_users": 0,
+    "skipped_users": 0,
+    "success_rate": "100.0%",
+    "changes_successfully_applied": [
+      "\u2705 Account ID to User ID mapping (account_id \u2192 userId)",
+      "\u2705 Timestamp conversion (ISO 8601 \u2192 milliseconds)",
+      "\u2705 Status mappings (VERIFIED \u2192 SUCCESSFUL, ACTIVE \u2192 ACTIVE)",
+      "\u2705 Risk level mapping (SUPREME \u2192 LOW, ADVANCED \u2192 MEDIUM)",
+      "\u2705 Legal entity structure (companyGeneralDetails, contactDetails)",
+      "\u2705 KYC/KYB metadata in tags with timestamp flags",
+      "\u2705 User segment mapping (SUPREME \u2192 ENTERPRISE)",
+      "\u2705 Registration identifier from account_nik",
+      "\u2705 Contact details from email and phone",
+      "\u2705 Business industry and operating countries"
+    ]
+  },
+  "user_results": [
+    {
+      "user_id": "063d12f4-977a-471a-90d1-961fbb4d2d57",
+      "janus_source": {
+        "account_id": "063d12f4-977a-471a-90d1-961fbb4d2d57",
+        "tenant_id": "3c58c08d-ac83-4781-b692-56b6a4118b4f",
+        "partner_id": "811212704",
+        "status": "ACTIVE",
+        "created_at": "2023-03-28T22:48:34.996Z",
+        "updated_at": "2025-08-06T00:01:36.845Z",
+        "metadata": "{\"kyb\": {\"checks\": [\"f470bc02-1b52-4833-9986-6686f866b7c5\"], \"status\": \"MANUALLY_VERIFIED\", \"tf_code\": null, \"kyb_flow\": \"PAYMENTS\", \"kyb_version\": \"V2\", \"approved_date\": [2025, 8, 6, 5, 31, 36, 728402000], \"referrer_info\": {\"user_id\": null, \"kyc_tier\": null, \"ops_code\": null, \"referrer_type\": null}, \"approver_email\": \"devi.handayani@bukuwarung.com\", \"is_tf_code_otp_verified\": true}, \"kyc_tier\": \"SUPREME\", \"kyc_source\": \"VIDA\", \"kyc_status\": \"VERIFIED\", \"account_nik\": \"3206261911790001\", \"kyc_attempt\": 0, \"account_name\": \"DARYANI S.PD\", \"ktp_check_id\": \"b95fc032-00b8-40b4-a002-9dfae6cb4fcb\", \"account_email\": \"daryani1979@gmail.com\", \"modified_date\": \"2023-10-09T06:33:38.114932\", \"completed_date\": \"2023-10-09T06:33:38.114932\", \"selfie_check_id\": \"95ed9079-7879-4c46-ad0a-a31a2fd10de3\", \"kyc_tier_updated_by\": \"devi.handayani@bukuwarung.com\", \"kyc_tier_upgraded_at\": [2025, 8, 6, 5, 31, 36, 835729000], \"kyc_registration_date\": \"2023-10-09T06:33:28.297896\", \"invalid_kyc_from_provider\": false, \"request_physical_verification\": {\"status\": \"MANUALLY_VERIFIED\", \"address\": \"J4QM+J9J, Jl. Sukarame, RT.Tasikmalaya RT24/RW.03, Sukarame, Kec. Sukarame, Kabupaten Tasikmalaya, Jawa Barat, Indonesia\", \"check_id\": \"da053a45-941b-4b41-a608-a6ecde2ff1cc\", \"latitude\": -7.3607969, \"longitude\": 108.1333475, \"submitted_date\": [2023, 10, 9, 9, 43, 55, 772400000]}}"
+      },
+      "flagright_mapped_request": {
+        "userId": "063d12f4-977a-471a-90d1-961fbb4d2d57",
+        "createdTimestamp": 1680043714996,
+        "legalEntity": {
+          "companyGeneralDetails": {
+            "businessIndustry": [
+              "FINANCIAL_SERVICES"
+            ],
+            "operatingCountries": [
+              "ID"
+            ],
+            "legalName": "DARYANI S.PD",
+            "userSegment": "ENTERPRISE"
+          },
+          "companyRegistrationDetails": {
+            "registrationIdentifier": "3206261911790001",
+            "countryOfRegistration": "ID"
+          },
+          "contactDetails": {
+            "emailIds": [
+              {
+                "emailId": "daryani1979@gmail.com",
+                "emailType": "BUSINESS"
+              }
+            ],
+            "phoneNumbers": [
+              {
+                "phoneNumber": "811212704",
+                "phoneType": "BUSINESS"
+              }
+            ]
+          }
+        },
+        "tags": [
+          {
+            "key": "tenant_id",
+            "value": "3c58c08d-ac83-4781-b692-56b6a4118b4f"
+          },
+          {
+            "key": "partner_id",
+            "value": "811212704"
+          },
+          {
+            "key": "account_status",
+            "value": "ACTIVE"
+          },
+          {
+            "key": "kyc_tier",
+            "value": "SUPREME"
+          },
+          {
+            "key": "kyc_status",
+            "value": "VERIFIED"
+          },
+          {
+            "key": "kyc_source",
+            "value": "VIDA"
+          },
+          {
+            "key": "ktp_check_id",
+            "value": "b95fc032-00b8-40b4-a002-9dfae6cb4fcb"
+          },
+          {
+            "key": "selfie_check_id",
+            "value": "95ed9079-7879-4c46-ad0a-a31a2fd10de3"
+          },
+          {
+            "key": "kyc_attempt",
+            "value": "0"
+          },
+          {
+            "key": "kyb_status",
+            "value": "MANUALLY_VERIFIED"
+          },
+          {
+            "key": "kyb_flow",
+            "value": "PAYMENTS"
+          },
+          {
+            "key": "kyb_version",
+            "value": "V2"
+          },
+          {
+            "key": "approver_email",
+            "value": "devi.handayani@bukuwarung.com"
+          },
+          {
+            "key": "created_at",
+            "value": "2023-03-28T22:48:34.996Z",
+            "isTimestamp": true
+          },
+          {
+            "key": "updated_at",
+            "value": "2025-08-06T00:01:36.845Z",
+            "isTimestamp": true
+          },
+          {
+            "key": "kyc_registration_date",
+            "value": "2023-10-09T06:33:28.297896",
+            "isTimestamp": true
+          },
+          {
+            "key": "completed_date",
+            "value": "2023-10-09T06:33:38.114932",
+            "isTimestamp": true
+          },
+          {
+            "key": "modified_date",
+            "value": "2023-10-09T06:33:38.114932",
+            "isTimestamp": true
+          }
+        ],
+        "kycStatusDetails": {
+          "status": "SUCCESSFUL"
+        },
+        "userStateDetails": {
+          "state": "ACTIVE"
+        },
+        "riskLevel": "LOW"
+      },
+      "api_response": {
+        "status": "success",
+        "success": true
+      }
+    }
+  ]
+}

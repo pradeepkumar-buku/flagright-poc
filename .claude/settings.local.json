@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp:*)",
+      "Bash(mkdir:*)",
+      "WebFetch(domain:docs.flagright.com)",
+      "mcp__atlassian__getAccessibleAtlassianResources",
+      "mcp__atlassian__getConfluenceSpaces",
+      "mcp__atlassian__createConfluencePage",
+      "mcp__atlassian__atlassianUserInfo",
+      "mcp__atlassian__createConfluencePage",
+      "mcp__atlassian__searchConfluenceUsingCql",
+      "mcp__atlassian__getConfluencePage",
+      "mcp__atlassian__getConfluencePage",
+      "mcp__claude-context__index_codebase",
+      "Bash(python3:*)",
+      "Bash(mv:*)",
+      "Bash(git init:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

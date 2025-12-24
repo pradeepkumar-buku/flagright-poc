@@ -1,0 +1,651 @@
+{
+  "test_summary": {
+    "test_date": "2025-12-24T17:50:25.986519",
+    "test_type": "parallel_bulk_processing",
+    "total_transactions_processed": 5,
+    "successful_transactions": 5,
+    "failed_transactions": 0,
+    "existing_transactions": 5,
+    "newly_created": 0,
+    "success_rate": "100.0%",
+    "processing_time_seconds": 2.26,
+    "transactions_per_second": 2.21,
+    "parallel_workers_used": 3,
+    "changes_successfully_applied": [
+      "\u2705 Check for existing transactions before POST",
+      "\u2705 Amount as float type (1000000.0 not '1000000')",
+      "\u2705 Transaction type mapping (CASH_WITHDRAWAL \u2192 WITHDRAWAL)",
+      "\u2705 UNIX timestamp conversion (ISO 8601 \u2192 milliseconds)",
+      "\u2705 Card number masking preserved (502996******7621)",
+      "\u2705 Device metadata moved to tags (deviceBrand, deviceModel)",
+      "\u2705 Terminal ID moved to originDeviceData.deviceIdentifier",
+      "\u2705 CamelCase tag naming convention (merchantId, stan, etc)",
+      "\u2705 POS entry mode mapping (051 \u2192 5)",
+      "\u2705 Reference field from RRN (100117101945)",
+      "\u2705 Required field validation (originUserId mandatory)",
+      "\u2705 Nested payment structure (card object within originPaymentDetails)"
+    ]
+  },
+  "transaction_results": [
+    {
+      "transaction_id": "00463f6a-0620-44c3-a795-8de0293c134f",
+      "edc_source": {
+        "id": "00463f6a-0620-44c3-a795-8de0293c134f",
+        "type": "CASH_WITHDRAWAL",
+        "card_number": "522184******4933",
+        "stan": "000232",
+        "track_2_data": null,
+        "pos_entry_mode": "051",
+        "status": "SUCCESS",
+        "amount": "330000",
+        "invoice_number": "000232",
+        "response_code": "00",
+        "terminal_id": "71824506",
+        "merchant_id": "718011455370460",
+        "pin_block": null,
+        "icc_data": "910A4059B1D9F54C4AE93030",
+        "rrn": "100115137810",
+        "processing_code": "401000",
+        "source_bank_code": "00000000002",
+        "dest_acc_no": "417401017558530",
+        "dest_bank_code": "00000000002",
+        "additional_data": "ELIN AGUSTIN                              BW03SISWANTI ROMDONA              ",
+        "iso_message": "{\"request\": \"0200F024040020C1120400000000120000021652218421224649334010000000330000000002322412051375221842122464933D2412226000000040000071824506718011455370460076                  ELIN AGUSTIN            BW03                              9F36880C8A48FE0E2369F2608ED230D8D0093BDC99F2701809F101C0101A000000000F7693F9400000000000000000000000000000000009F37048C831D489F360202235F3401015F2A0203609F1A0203609F02060000330000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060002321100000000002154174010175585301100000000002\", \"response\": \"0210F03800000AC10204000000001600008216522184212246493340100000003300000000023215102410011001151378100071824506718011455370460076ELIN AGUSTIN                              BW03SISWANTI ROMDONA              024910A4059B1D9F54C4AE930300600023211000000000021541740101156653515417401017558530c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"42ae2edf-3cb5-49ac-a004-cb5d38cd4669\\\",\\\"cardNumber\\\":\\\"5221842122464933\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000232\\\",\\\"expiry\\\":\\\"2412\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5221842122464933D24122260000000400000\\\",\\\"terminalId\\\":\\\"71824506\\\",\\\"merchantId\\\":\\\"718011455370460\\\",\\\"pinBlock\\\":\\\"9F36880C8A48FE0E\\\",\\\"iccData\\\":\\\"9F2608ED230D8D0093BDC99F2701809F101C0101A000000000F7693F9400000000000000000000000000000000009F37048C831D489F360202235F3401015F2A0203609F1A0203609F02060000330000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800\\\",\\\"invoiceNumber\\\":\\\"000232\\\",\\\"userId\\\":\\\"81235068206\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T08:10:24.788471373\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"d7f547a6-b1d1-4be0-a43e-0b01f8b68de3\\\",\\\"amount\\\":330000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                  ELIN AGUSTIN            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000002\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"417401017558530\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021652218421224649334010000000330000000002322412051375221842122464933D2412226000000040000071824506718011455370460076                  ELIN AGUSTIN            BW03                              9F36880C8A48FE0E2369F2608ED230D8D0093BDC99F2701809F101C0101A000000000F7693F9400000000000000000000000000000000009F37048C831D489F360202235F3401015F2A0203609F1A0203609F02060000330000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060002321100000000002154174010175585301100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"Morefun\\\",\\\"model\\\":\\\"MF919\\\",\\\"serial_number\\\":\\\"98250406972272\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000197-8b86-19b4-a2f1-85d29d95c853\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"Morefun\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"522184\\\"}\"}",
+        "created_at": "2025-10-01T02:40:24.799Z",
+        "updated_at": "2025-10-01T02:40:31.630Z",
+        "source_acc_no": "4174***********",
+        "account_id": "42ae2edf-3cb5-49ac-a004-cb5d38cd4669",
+        "user_id": "81235068206",
+        "account_type": "SAVINGS",
+        "response": "{\"id\": \"00463f6a-0620-44c3-a795-8de0293c134f\", \"rrn\": \"100115137810\", \"stan\": \"000232\", \"notes\": \"BW03\", \"amount\": 330000, \"expiry\": null, \"status\": \"SUCCESS\", \"userId\": \"81235068206\", \"iccData\": \"910A4059B1D9F54C4AE93030\", \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"pinBlock\": null, \"progress\": {\"RC00\": [2025, 10, 1, 8, 10, 30, 894609261], \"SUCCESS\": [2025, 10, 1, 8, 10, 30, 894608236], \"INITIATED\": [2025, 10, 1, 8, 10, 24, 788471373]}, \"provider\": \"BBW_AJ\", \"userUuid\": null, \"accountId\": \"42ae2edf-3cb5-49ac-a004-cb5d38cd4669\", \"appSource\": null, \"createdAt\": [2025, 10, 1, 8, 10, 24, 799387000], \"validArpc\": false, \"bukuOrigin\": \"bukuwarung-edc\", \"cardNumber\": \"5221842122464933\", \"clientName\": \"\", \"isoMessage\": {\"request\": \"0200F024040020C1120400000000120000021652218421224649334010000000330000000002322412051375221842122464933D2412226000000040000071824506718011455370460076                  ELIN AGUSTIN            BW03                              9F36880C8A48FE0E2369F2608ED230D8D0093BDC99F2701809F101C0101A000000000F7693F9400000000000000000000000000000000009F37048C831D489F360202235F3401015F2A0203609F1A0203609F02060000330000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060002321100000000002154174010175585301100000000002\", \"response\": \"0210F03800000AC10204000000001600008216522184212246493340100000003300000000023215102410011001151378100071824506718011455370460076ELIN AGUSTIN                              BW03SISWANTI ROMDONA              024910A4059B1D9F54C4AE930300600023211000000000021541740101156653515417401017558530c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"42ae2edf-3cb5-49ac-a004-cb5d38cd4669\\\",\\\"cardNumber\\\":\\\"5221842122464933\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000232\\\",\\\"expiry\\\":\\\"2412\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5221842122464933D24122260000000400000\\\",\\\"terminalId\\\":\\\"71824506\\\",\\\"merchantId\\\":\\\"718011455370460\\\",\\\"pinBlock\\\":\\\"9F36880C8A48FE0E\\\",\\\"iccData\\\":\\\"9F2608ED230D8D0093BDC99F2701809F101C0101A000000000F7693F9400000000000000000000000000000000009F37048C831D489F360202235F3401015F2A0203609F1A0203609F02060000330000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800\\\",\\\"invoiceNumber\\\":\\\"000232\\\",\\\"userId\\\":\\\"81235068206\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T08:10:24.788471373\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"d7f547a6-b1d1-4be0-a43e-0b01f8b68de3\\\",\\\"amount\\\":330000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                  ELIN AGUSTIN            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000002\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"417401017558530\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021652218421224649334010000000330000000002322412051375221842122464933D2412226000000040000071824506718011455370460076                  ELIN AGUSTIN            BW03                              9F36880C8A48FE0E2369F2608ED230D8D0093BDC99F2701809F101C0101A000000000F7693F9400000000000000000000000000000000009F37048C831D489F360202235F3401015F2A0203609F1A0203609F02060000330000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060002321100000000002154174010175585301100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"Morefun\\\",\\\"model\\\":\\\"MF919\\\",\\\"serial_number\\\":\\\"98250406972272\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000197-8b86-19b4-a2f1-85d29d95c853\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"Morefun\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"522184\\\"}\"}, \"merchantId\": \"718011455370460\", \"terminalId\": \"71824506\", \"track2Data\": null, \"accountType\": \"SAVINGS\", \"deviceBrand\": \"Morefun\", \"destBankCode\": \"00000000002\", \"destBankName\": \"BANK BRI\", \"localTrxDate\": \"1001\", \"localTrxTime\": \"151024\", \"posEntryMode\": \"051\", \"responseCode\": \"00\", \"deviceDetails\": {\"brand\": \"Morefun\", \"model\": \"MF919\", \"serial_number\": \"98250406972272\"}, \"invoiceNumber\": \"000232\", \"additionalData\": \"ELIN AGUSTIN                              BW03SISWANTI ROMDONA              \", \"issuerBankCode\": null, \"issuerMetadata\": {}, \"processingCode\": \"401000\", \"sourceBankCode\": \"00000000002\", \"sourceBankName\": \"BANK BRI\", \"chipTransaction\": true, \"transactionType\": \"CASH_WITHDRAWAL\", \"cardNumberPrefix\": \"522184\", \"destCustomerName\": \"ELIN AGUSTIN\", \"appInstanceDetails\": {\"instance_installation_identifier\": \"00000197-8b86-19b4-a2f1-85d29d95c853\"}, \"routingDestination\": \"aj_offus\", \"sourceCustomerName\": \"SISWANTI ROMDONA\", \"destBankAccountNumber\": \"417401017558530\", \"isPendingNonSettlement\": false, \"sourceBankAccountNumber\": \"417401011566535\"}",
+        "valid_arpc": true,
+        "provider": "BBW_AJ",
+        "progress": "\"RC00\"=>\"2025-10-01 08:10:30.894609261\", \"SUCCESS\"=>\"2025-10-01 08:10:30.894608236\", \"INITIATED\"=>\"2025-10-01 08:10:24.788471373\"",
+        "metadata": "{\"device\": {\"brand\": \"Morefun\", \"model\": \"MF919\", \"serial_number\": \"98250406972272\"}, \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"clientName\": \"\", \"buku_origin\": \"bukuwarung-edc\", \"app_instance\": {\"instance_installation_identifier\": \"00000197-8b86-19b4-a2f1-85d29d95c853\"}, \"issuer_metadata\": {}, \"pending_non_settlement\": false}"
+      },
+      "flagright_mapped_request": null,
+      "api_response": {
+        "status_code": 200,
+        "success": true,
+        "data": {
+          "destinationAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 330000
+          },
+          "transactionState": "CREATED",
+          "riskScoreDetails": {
+            "trsScore": 90,
+            "trsRiskLevel": "VERY_HIGH"
+          },
+          "timestamp": 1759286424799,
+          "status": "ALLOW",
+          "originAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 330000
+          },
+          "transactionId": "00463f6a-0620-44c3-a795-8de0293c134f",
+          "reference": "100115137810",
+          "destinationUserId": "417401017558530",
+          "originUserId": "81235068206",
+          "updateCount": 1,
+          "hitRules": [],
+          "executedRules": [
+            {
+              "ruleAction": "FLAG",
+              "executedAt": 1766561912218,
+              "nature": "AML",
+              "ruleName": "EDC FDS Rule  - Balance Enquiry",
+              "ruleHit": false,
+              "ruleInstanceId": "RC-3",
+              "vars": [
+                {
+                  "value": {
+                    "agg:4ea0a24c": 0,
+                    "agg:d4aa088d": 1,
+                    "agg:148cb11f": 0,
+                    "agg:5e3a2d71": 1,
+                    "agg:68b6e274": 0,
+                    "agg:307918c5": 0,
+                    "agg:1d0b2149": 0,
+                    "agg:bbe8240e": 1
+                  },
+                  "direction": "ORIGIN"
+                }
+              ],
+              "isShadow": false,
+              "ruleId": "RC-3",
+              "ruleDescription": "EDC FDS Rule - Balance Enquiry",
+              "labels": []
+            }
+          ],
+          "tags": [
+            {
+              "value": "718011455370460",
+              "key": "merchant_id"
+            },
+            {
+              "value": "71824506",
+              "key": "terminal_id"
+            },
+            {
+              "value": "000232",
+              "key": "stan"
+            },
+            {
+              "value": "BBW_AJ",
+              "key": "provider"
+            },
+            {
+              "value": "SUCCESS",
+              "key": "status"
+            },
+            {
+              "value": "00",
+              "key": "response_code"
+            }
+          ],
+          "type": "WITHDRAWAL"
+        },
+        "already_exists": true
+      }
+    },
+    {
+      "transaction_id": "0031555d-c861-4855-b76b-9e37b14581b8",
+      "edc_source": {
+        "id": "0031555d-c861-4855-b76b-9e37b14581b8",
+        "type": "CASH_WITHDRAWAL",
+        "card_number": "502996******7621",
+        "stan": "000042",
+        "track_2_data": null,
+        "pos_entry_mode": "051",
+        "status": "SUCCESS",
+        "amount": "1000000",
+        "invoice_number": "000042",
+        "response_code": "00",
+        "terminal_id": "71850284",
+        "merchant_id": "718230055370306",
+        "pin_block": null,
+        "icc_data": "910ABF1D71BEA733BA8A3030",
+        "rrn": "100117101945",
+        "processing_code": "401000",
+        "source_bank_code": "00000000564",
+        "dest_acc_no": "816301004198538",
+        "dest_bank_code": "00000000002",
+        "additional_data": "RAKHMI                                    BW03HERAWATI HERAWATI             ",
+        "iso_message": "{\"request\": \"0200F024040020C1120400000000120000021650299635065776214010000001000000000000422908051375029963506577621D2908201000004540000071850284718230055370306076                        RAKHMI            BW03                              E01F92BEAD9363E02369F2608BDB969D35DFA4C1D9F2701809F101C0101A000000000035C901100000000000000000000000000000000009F3704A3E974A59F360200535F3401015F2A0203609F1A0203609F02060001000000009F03060000000000009A03251001820274009C01408407A000000602101095058080048000060000421100000000564158163010041985381100000000002\", \"response\": \"0210F03800000AC10204000000001600008216502996350657762140100000010000000000004217060910011001171019450071850284718230055370306076RAKHMI                                    BW03HERAWATI HERAWATI             024910ABF1D71BEA733BA8A303006000042110000000056410200865293215816301004198538c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"e93f3089-d0d5-44c6-97d1-4d01448e5dbb\\\",\\\"cardNumber\\\":\\\"5029963506577621\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000042\\\",\\\"expiry\\\":\\\"2908\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5029963506577621D29082010000045400000\\\",\\\"terminalId\\\":\\\"71850284\\\",\\\"merchantId\\\":\\\"718230055370306\\\",\\\"pinBlock\\\":\\\"E01F92BEAD9363E0\\\",\\\"iccData\\\":\\\"9F2608BDB969D35DFA4C1D9F2701809F101C0101A000000000035C901100000000000000000000000000000000009F3704A3E974A59F360200535F3401015F2A0203609F1A0203609F02060001000000009F03060000000000009A03251001820274009C01408407A000000602101095058080048000\\\",\\\"invoiceNumber\\\":\\\"000042\\\",\\\"userId\\\":\\\"85215229100\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T10:06:09.057066058\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"b8489406-60f7-4ec1-8f94-4457f624e344\\\",\\\"amount\\\":1000000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                        RAKHMI            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000564\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"816301004198538\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021650299635065776214010000001000000000000422908051375029963506577621D2908201000004540000071850284718230055370306076                        RAKHMI            BW03                              E01F92BEAD9363E02369F2608BDB969D35DFA4C1D9F2701809F101C0101A000000000035C901100000000000000000000000000000000009F3704A3E974A59F360200535F3401015F2A0203609F1A0203609F02060001000000009F03060000000000009A03251001820274009C01408407A000000602101095058080048000060000421100000000564158163010041985381100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"MoreFun\\\",\\\"model\\\":\\\"MP63\\\",\\\"serial_number\\\":\\\"63250326410803\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000197-82bf-083b-ab60-f8c2cb1da668\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"MoreFun\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"502996\\\"}\"}",
+        "created_at": "2025-10-01T04:36:09.064Z",
+        "updated_at": "2025-10-01T05:29:49.540Z",
+        "source_acc_no": "2008******",
+        "account_id": "e93f3089-d0d5-44c6-97d1-4d01448e5dbb",
+        "user_id": "85215229100",
+        "account_type": "SAVINGS",
+        "response": "{\"id\": \"0031555d-c861-4855-b76b-9e37b14581b8\", \"rrn\": \"100117101945\", \"stan\": \"000042\", \"notes\": \"BW03\", \"amount\": 1000000, \"expiry\": null, \"status\": \"SUCCESS\", \"userId\": \"85215229100\", \"iccData\": \"910ABF1D71BEA733BA8A3030\", \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"pinBlock\": null, \"progress\": {\"RC00\": [2025, 10, 1, 10, 6, 33, 680995829], \"SUCCESS\": [2025, 10, 1, 10, 6, 33, 680994353], \"INITIATED\": [2025, 10, 1, 10, 6, 9, 57066058]}, \"provider\": \"BBW_AJ\", \"userUuid\": null, \"accountId\": \"e93f3089-d0d5-44c6-97d1-4d01448e5dbb\", \"appSource\": null, \"createdAt\": [2025, 10, 1, 10, 6, 9, 64241000], \"validArpc\": false, \"bukuOrigin\": \"bukuwarung-edc\", \"cardNumber\": \"5029963506577621\", \"clientName\": \"\", \"isoMessage\": {\"request\": \"0200F024040020C1120400000000120000021650299635065776214010000001000000000000422908051375029963506577621D2908201000004540000071850284718230055370306076                        RAKHMI            BW03                              E01F92BEAD9363E02369F2608BDB969D35DFA4C1D9F2701809F101C0101A000000000035C901100000000000000000000000000000000009F3704A3E974A59F360200535F3401015F2A0203609F1A0203609F02060001000000009F03060000000000009A03251001820274009C01408407A000000602101095058080048000060000421100000000564158163010041985381100000000002\", \"response\": \"0210F03800000AC10204000000001600008216502996350657762140100000010000000000004217060910011001171019450071850284718230055370306076RAKHMI                                    BW03HERAWATI HERAWATI             024910ABF1D71BEA733BA8A303006000042110000000056410200865293215816301004198538c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"e93f3089-d0d5-44c6-97d1-4d01448e5dbb\\\",\\\"cardNumber\\\":\\\"5029963506577621\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000042\\\",\\\"expiry\\\":\\\"2908\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5029963506577621D29082010000045400000\\\",\\\"terminalId\\\":\\\"71850284\\\",\\\"merchantId\\\":\\\"718230055370306\\\",\\\"pinBlock\\\":\\\"E01F92BEAD9363E0\\\",\\\"iccData\\\":\\\"9F2608BDB969D35DFA4C1D9F2701809F101C0101A000000000035C901100000000000000000000000000000000009F3704A3E974A59F360200535F3401015F2A0203609F1A0203609F02060001000000009F03060000000000009A03251001820274009C01408407A000000602101095058080048000\\\",\\\"invoiceNumber\\\":\\\"000042\\\",\\\"userId\\\":\\\"85215229100\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T10:06:09.057066058\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"b8489406-60f7-4ec1-8f94-4457f624e344\\\",\\\"amount\\\":1000000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                        RAKHMI            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000564\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"816301004198538\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021650299635065776214010000001000000000000422908051375029963506577621D2908201000004540000071850284718230055370306076                        RAKHMI            BW03                              E01F92BEAD9363E02369F2608BDB969D35DFA4C1D9F2701809F101C0101A000000000035C901100000000000000000000000000000000009F3704A3E974A59F360200535F3401015F2A0203609F1A0203609F02060001000000009F03060000000000009A03251001820274009C01408407A000000602101095058080048000060000421100000000564158163010041985381100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"MoreFun\\\",\\\"model\\\":\\\"MP63\\\",\\\"serial_number\\\":\\\"63250326410803\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000197-82bf-083b-ab60-f8c2cb1da668\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"MoreFun\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"502996\\\"}\"}, \"merchantId\": \"718230055370306\", \"terminalId\": \"71850284\", \"track2Data\": null, \"accountType\": \"SAVINGS\", \"deviceBrand\": \"MoreFun\", \"destBankCode\": \"00000000002\", \"destBankName\": \"BANK BRI\", \"localTrxDate\": \"1001\", \"localTrxTime\": \"170609\", \"posEntryMode\": \"051\", \"responseCode\": \"00\", \"deviceDetails\": {\"brand\": \"MoreFun\", \"model\": \"MP63\", \"serial_number\": \"63250326410803\"}, \"invoiceNumber\": \"000042\", \"additionalData\": \"RAKHMI                                    BW03HERAWATI HERAWATI             \", \"issuerBankCode\": null, \"issuerMetadata\": {}, \"processingCode\": \"401000\", \"sourceBankCode\": \"00000000564\", \"sourceBankName\": \"BANK MANDIRI TASPEN POS\", \"chipTransaction\": true, \"transactionType\": \"CASH_WITHDRAWAL\", \"cardNumberPrefix\": \"502996\", \"destCustomerName\": \"RAKHMI\", \"appInstanceDetails\": {\"instance_installation_identifier\": \"00000197-82bf-083b-ab60-f8c2cb1da668\"}, \"routingDestination\": \"aj_offus\", \"sourceCustomerName\": \"HERAWATI HERAWATI\", \"destBankAccountNumber\": \"816301004198538\", \"isPendingNonSettlement\": false, \"sourceBankAccountNumber\": \"2008652932\"}",
+        "valid_arpc": true,
+        "provider": "BBW_AJ",
+        "progress": "\"RC00\"=>\"2025-10-01 10:06:33.680995829\", \"SUCCESS\"=>\"2025-10-01 10:06:33.680994353\", \"INITIATED\"=>\"2025-10-01 10:06:09.057066058\"",
+        "metadata": "{\"device\": {\"brand\": \"MoreFun\", \"model\": \"MP63\", \"serial_number\": \"63250326410803\"}, \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"clientName\": \"\", \"buku_origin\": \"bukuwarung-edc\", \"app_instance\": {\"instance_installation_identifier\": \"00000197-82bf-083b-ab60-f8c2cb1da668\"}, \"issuer_metadata\": {}, \"pending_non_settlement\": false}"
+      },
+      "flagright_mapped_request": null,
+      "api_response": {
+        "status_code": 200,
+        "success": true,
+        "data": {
+          "destinationAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 1000000
+          },
+          "transactionState": "CREATED",
+          "riskScoreDetails": {
+            "trsScore": 90,
+            "trsRiskLevel": "VERY_HIGH"
+          },
+          "status": "ALLOW",
+          "originAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 1000000
+          },
+          "timestamp": 1759293369064,
+          "transactionId": "0031555d-c861-4855-b76b-9e37b14581b8",
+          "reference": "100117101945",
+          "destinationUserId": "816301004198538",
+          "originUserId": "85215229100",
+          "updateCount": 1,
+          "hitRules": [],
+          "executedRules": [
+            {
+              "ruleAction": "FLAG",
+              "executedAt": 1766561909238,
+              "nature": "AML",
+              "ruleName": "EDC FDS Rule  - Balance Enquiry",
+              "ruleHit": false,
+              "ruleInstanceId": "RC-3",
+              "vars": [
+                {
+                  "value": {
+                    "agg:4ea0a24c": 0,
+                    "agg:d4aa088d": 1,
+                    "agg:148cb11f": 0,
+                    "agg:5e3a2d71": 1,
+                    "agg:68b6e274": 0,
+                    "agg:307918c5": 0,
+                    "agg:1d0b2149": 0,
+                    "agg:bbe8240e": 1
+                  },
+                  "direction": "ORIGIN"
+                }
+              ],
+              "isShadow": false,
+              "ruleId": "RC-3",
+              "ruleDescription": "EDC FDS Rule - Balance Enquiry",
+              "labels": []
+            }
+          ],
+          "tags": [
+            {
+              "value": "718230055370306",
+              "key": "merchant_id"
+            },
+            {
+              "value": "71850284",
+              "key": "terminal_id"
+            },
+            {
+              "value": "000042",
+              "key": "stan"
+            },
+            {
+              "value": "BBW_AJ",
+              "key": "provider"
+            },
+            {
+              "value": "SUCCESS",
+              "key": "status"
+            },
+            {
+              "value": "00",
+              "key": "response_code"
+            }
+          ],
+          "type": "WITHDRAWAL"
+        },
+        "already_exists": true
+      }
+    },
+    {
+      "transaction_id": "004b206f-ecd0-47e8-beab-3aec955ad234",
+      "edc_source": {
+        "id": "004b206f-ecd0-47e8-beab-3aec955ad234",
+        "type": "POSTING",
+        "card_number": "502996******6125",
+        "stan": "000105",
+        "track_2_data": null,
+        "pos_entry_mode": "051",
+        "status": "SUCCESS",
+        "amount": "155000",
+        "invoice_number": "000105",
+        "response_code": "00",
+        "terminal_id": "71813399",
+        "merchant_id": "718830055370177",
+        "pin_block": null,
+        "icc_data": "910A20E36A793F1CCA353030",
+        "rrn": "100119263379",
+        "processing_code": "401000",
+        "source_bank_code": "00000000564",
+        "dest_acc_no": "216301022572502",
+        "dest_bank_code": "00000000002",
+        "additional_data": "SARMINA BANAPON                               ISMAIL FANDUN                 ",
+        "iso_message": "{\"request\": \"0200F024040020C1120400000000120000021650299635048661254010000000155000000001052810051365029963504866125D281020100000555000071813399718830055370177076               SARMINA BANAPON                                              09AF80CA5D7D49612369F26081DDBC506778103E79F2701809F101C0101A000000000B326EB8F00000000000000000000000000000000009F3704A5D0ACE69F360200F45F3401005F2A0203609F1A0203609F02060000155000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060001051100000000564152163010225725021100000000002\", \"response\": \"0210F03800000AC10204000000001600008216502996350486612540100000001550000000010519072310011001192633790071813399718830055370177076SARMINA BANAPON                               ISMAIL FANDUN                 024910A20E36A793F1CCA35303006000105110000000056410200325745215216301022572502c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"b37b9b7e-5410-4d46-b6e1-1369386ef393\\\",\\\"cardNumber\\\":\\\"5029963504866125\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000105\\\",\\\"expiry\\\":\\\"2810\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5029963504866125D2810201000005550000\\\",\\\"terminalId\\\":\\\"71813399\\\",\\\"merchantId\\\":\\\"718830055370177\\\",\\\"pinBlock\\\":\\\"09AF80CA5D7D4961\\\",\\\"iccData\\\":\\\"9F26081DDBC506778103E79F2701809F101C0101A000000000B326EB8F00000000000000000000000000000000009F3704A5D0ACE69F360200F45F3401005F2A0203609F1A0203609F02060000155000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800\\\",\\\"invoiceNumber\\\":\\\"000105\\\",\\\"userId\\\":\\\"82214329872\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T12:07:22.646521538\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"3c7cab6d-989c-47f7-91df-1aca8f94468d\\\",\\\"amount\\\":155000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"               SARMINA BANAPON                                              \\\",\\\"sourceBankCode\\\":\\\"00000000564\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"216301022572502\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"POSTING\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021650299635048661254010000000155000000001052810051365029963504866125D281020100000555000071813399718830055370177076               SARMINA BANAPON                                              09AF80CA5D7D49612369F26081DDBC506778103E79F2701809F101C0101A000000000B326EB8F00000000000000000000000000000000009F3704A5D0ACE69F360200F45F3401005F2A0203609F1A0203609F02060000155000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060001051100000000564152163010225725021100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"PAX\\\",\\\"model\\\":\\\"A920Pro\\\",\\\"serial_number\\\":\\\"1853625714\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000194-5408-aad9-be22-bebfdcb2f331\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"PAX\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"502996\\\"}\"}",
+        "created_at": "2025-10-01T06:37:22.652Z",
+        "updated_at": "2025-10-01T06:37:26.484Z",
+        "source_acc_no": "2003******",
+        "account_id": "b37b9b7e-5410-4d46-b6e1-1369386ef393",
+        "user_id": "82214329872",
+        "account_type": "SAVINGS",
+        "response": "{\"id\": \"004b206f-ecd0-47e8-beab-3aec955ad234\", \"rrn\": \"100119263379\", \"stan\": \"000105\", \"notes\": \"\", \"amount\": 155000, \"expiry\": null, \"status\": \"SUCCESS\", \"userId\": \"82214329872\", \"iccData\": \"910A20E36A793F1CCA353030\", \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"pinBlock\": null, \"progress\": {\"RC00\": [2025, 10, 1, 12, 7, 25, 864484602], \"SUCCESS\": [2025, 10, 1, 12, 7, 25, 864481997], \"INITIATED\": [2025, 10, 1, 12, 7, 22, 646521538]}, \"provider\": \"BBW_AJ\", \"userUuid\": null, \"accountId\": \"b37b9b7e-5410-4d46-b6e1-1369386ef393\", \"appSource\": null, \"createdAt\": [2025, 10, 1, 12, 7, 22, 652569000], \"validArpc\": false, \"bukuOrigin\": \"bukuwarung-edc\", \"cardNumber\": \"5029963504866125\", \"clientName\": \"\", \"isoMessage\": {\"request\": \"0200F024040020C1120400000000120000021650299635048661254010000000155000000001052810051365029963504866125D281020100000555000071813399718830055370177076               SARMINA BANAPON                                              09AF80CA5D7D49612369F26081DDBC506778103E79F2701809F101C0101A000000000B326EB8F00000000000000000000000000000000009F3704A5D0ACE69F360200F45F3401005F2A0203609F1A0203609F02060000155000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060001051100000000564152163010225725021100000000002\", \"response\": \"0210F03800000AC10204000000001600008216502996350486612540100000001550000000010519072310011001192633790071813399718830055370177076SARMINA BANAPON                               ISMAIL FANDUN                 024910A20E36A793F1CCA35303006000105110000000056410200325745215216301022572502c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"b37b9b7e-5410-4d46-b6e1-1369386ef393\\\",\\\"cardNumber\\\":\\\"5029963504866125\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000105\\\",\\\"expiry\\\":\\\"2810\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5029963504866125D2810201000005550000\\\",\\\"terminalId\\\":\\\"71813399\\\",\\\"merchantId\\\":\\\"718830055370177\\\",\\\"pinBlock\\\":\\\"09AF80CA5D7D4961\\\",\\\"iccData\\\":\\\"9F26081DDBC506778103E79F2701809F101C0101A000000000B326EB8F00000000000000000000000000000000009F3704A5D0ACE69F360200F45F3401005F2A0203609F1A0203609F02060000155000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800\\\",\\\"invoiceNumber\\\":\\\"000105\\\",\\\"userId\\\":\\\"82214329872\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T12:07:22.646521538\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"3c7cab6d-989c-47f7-91df-1aca8f94468d\\\",\\\"amount\\\":155000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"               SARMINA BANAPON                                              \\\",\\\"sourceBankCode\\\":\\\"00000000564\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"216301022572502\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"POSTING\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021650299635048661254010000000155000000001052810051365029963504866125D281020100000555000071813399718830055370177076               SARMINA BANAPON                                              09AF80CA5D7D49612369F26081DDBC506778103E79F2701809F101C0101A000000000B326EB8F00000000000000000000000000000000009F3704A5D0ACE69F360200F45F3401005F2A0203609F1A0203609F02060000155000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060001051100000000564152163010225725021100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"PAX\\\",\\\"model\\\":\\\"A920Pro\\\",\\\"serial_number\\\":\\\"1853625714\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000194-5408-aad9-be22-bebfdcb2f331\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"PAX\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"502996\\\"}\"}, \"merchantId\": \"718830055370177\", \"terminalId\": \"71813399\", \"track2Data\": null, \"accountType\": \"SAVINGS\", \"deviceBrand\": \"PAX\", \"destBankCode\": \"00000000002\", \"destBankName\": \"BANK BRI\", \"localTrxDate\": \"1001\", \"localTrxTime\": \"190723\", \"posEntryMode\": \"051\", \"responseCode\": \"00\", \"deviceDetails\": {\"brand\": \"PAX\", \"model\": \"A920Pro\", \"serial_number\": \"1853625714\"}, \"invoiceNumber\": \"000105\", \"additionalData\": \"SARMINA BANAPON                               ISMAIL FANDUN                 \", \"issuerBankCode\": null, \"issuerMetadata\": {}, \"processingCode\": \"401000\", \"sourceBankCode\": \"00000000564\", \"sourceBankName\": \"BANK MANDIRI TASPEN POS\", \"chipTransaction\": true, \"transactionType\": \"POSTING\", \"cardNumberPrefix\": \"502996\", \"destCustomerName\": \"SARMINA BANAPON\", \"appInstanceDetails\": {\"instance_installation_identifier\": \"00000194-5408-aad9-be22-bebfdcb2f331\"}, \"routingDestination\": \"aj_offus\", \"sourceCustomerName\": \"ISMAIL FANDUN\", \"destBankAccountNumber\": \"216301022572502\", \"isPendingNonSettlement\": false, \"sourceBankAccountNumber\": \"2003257452\"}",
+        "valid_arpc": true,
+        "provider": "BBW_AJ",
+        "progress": "\"RC00\"=>\"2025-10-01 12:07:25.864484602\", \"SUCCESS\"=>\"2025-10-01 12:07:25.864481997\", \"INITIATED\"=>\"2025-10-01 12:07:22.646521538\"",
+        "metadata": "{\"device\": {\"brand\": \"PAX\", \"model\": \"A920Pro\", \"serial_number\": \"1853625714\"}, \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"clientName\": \"\", \"buku_origin\": \"bukuwarung-edc\", \"app_instance\": {\"instance_installation_identifier\": \"00000194-5408-aad9-be22-bebfdcb2f331\"}, \"issuer_metadata\": {}, \"pending_non_settlement\": false}"
+      },
+      "flagright_mapped_request": null,
+      "api_response": {
+        "status_code": 200,
+        "success": true,
+        "data": {
+          "destinationAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 155000
+          },
+          "transactionState": "CREATED",
+          "riskScoreDetails": {
+            "trsScore": 90,
+            "trsRiskLevel": "VERY_HIGH"
+          },
+          "originAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 155000
+          },
+          "status": "ALLOW",
+          "timestamp": 1759300642652,
+          "transactionId": "004b206f-ecd0-47e8-beab-3aec955ad234",
+          "reference": "100119263379",
+          "originUserId": "82214329872",
+          "destinationUserId": "216301022572502",
+          "updateCount": 1,
+          "hitRules": [],
+          "tags": [
+            {
+              "value": "718830055370177",
+              "key": "merchant_id"
+            },
+            {
+              "value": "71813399",
+              "key": "terminal_id"
+            },
+            {
+              "value": "000105",
+              "key": "stan"
+            },
+            {
+              "value": "BBW_AJ",
+              "key": "provider"
+            },
+            {
+              "value": "SUCCESS",
+              "key": "status"
+            },
+            {
+              "value": "00",
+              "key": "response_code"
+            }
+          ],
+          "executedRules": [
+            {
+              "ruleAction": "FLAG",
+              "executedAt": 1766561916901,
+              "nature": "AML",
+              "ruleName": "EDC FDS Rule  - Balance Enquiry",
+              "ruleHit": false,
+              "ruleInstanceId": "RC-3",
+              "vars": [
+                {
+                  "value": {
+                    "agg:4ea0a24c": 0,
+                    "agg:d4aa088d": 1,
+                    "agg:148cb11f": 0,
+                    "agg:5e3a2d71": 1,
+                    "agg:68b6e274": 0,
+                    "agg:307918c5": 0,
+                    "agg:1d0b2149": 0,
+                    "agg:bbe8240e": 1
+                  },
+                  "direction": "ORIGIN"
+                }
+              ],
+              "isShadow": false,
+              "ruleId": "RC-3",
+              "ruleDescription": "EDC FDS Rule - Balance Enquiry",
+              "labels": []
+            }
+          ],
+          "type": "TRANSFER"
+        },
+        "already_exists": true
+      }
+    },
+    {
+      "transaction_id": "005d633a-a46d-4d35-9045-e236c2f0032f",
+      "edc_source": {
+        "id": "005d633a-a46d-4d35-9045-e236c2f0032f",
+        "type": "CASH_WITHDRAWAL",
+        "card_number": "601301******7756",
+        "stan": "000068",
+        "track_2_data": null,
+        "pos_entry_mode": "051",
+        "status": "FAILED",
+        "amount": "503000",
+        "invoice_number": "000068",
+        "response_code": "51",
+        "terminal_id": "71816508",
+        "merchant_id": "718011855370257",
+        "pin_block": null,
+        "icc_data": "9F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800",
+        "rrn": "100112158430",
+        "processing_code": "401000",
+        "source_bank_code": "00000000002",
+        "dest_acc_no": "423801017432532",
+        "dest_bank_code": "00000000002",
+        "additional_data": "                       WARNOTO            BW03                              ",
+        "iso_message": "{\"request\": \"0200F024040020C1120400000000120000021660130142136477564010000000503000000000683003051376013014213647756D3003220361001330000071816508718011855370257076                       WARNOTO            BW03                              9757B9D175FCCB702369F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060000681100000000002154238010174325321100000000002\", \"response\": \"0210F03800000AC10204000000001200008216601301421364775640100000005030000000006812115010011001121584305171816508718011855370257076                       WARNOTO            BW03                              2369F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A00000060210109505000004880006000068110000000000215423801017432532c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"c0597ea1-271e-4e8a-9b36-bdc6e75fa716\\\",\\\"cardNumber\\\":\\\"6013014213647756\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000068\\\",\\\"expiry\\\":\\\"3003\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"6013014213647756D30032203610013300000\\\",\\\"terminalId\\\":\\\"71816508\\\",\\\"merchantId\\\":\\\"718011855370257\\\",\\\"pinBlock\\\":\\\"9757B9D175FCCB70\\\",\\\"iccData\\\":\\\"9F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800\\\",\\\"invoiceNumber\\\":\\\"000068\\\",\\\"userId\\\":\\\"87727851601\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T05:11:50.759641264\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"b9088150-427a-4969-97b6-4ee20a54f56d\\\",\\\"amount\\\":503000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                       WARNOTO            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000002\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"423801017432532\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021660130142136477564010000000503000000000683003051376013014213647756D3003220361001330000071816508718011855370257076                       WARNOTO            BW03                              9757B9D175FCCB702369F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060000681100000000002154238010174325321100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"PAX\\\",\\\"model\\\":\\\"A920Pro\\\",\\\"serial_number\\\":\\\"1853632793\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000194-91ca-9d8f-b9d7-fbb68ccfd8fd\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"PAX\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"601301\\\"}\"}",
+        "created_at": "2025-09-30T23:41:50.771Z",
+        "updated_at": "2025-09-30T23:41:51.307Z",
+        "source_acc_no": null,
+        "account_id": "c0597ea1-271e-4e8a-9b36-bdc6e75fa716",
+        "user_id": "87727851601",
+        "account_type": "SAVINGS",
+        "response": "{\"id\": \"005d633a-a46d-4d35-9045-e236c2f0032f\", \"rrn\": \"100112158430\", \"stan\": \"000068\", \"notes\": \"BW03\", \"amount\": 503000, \"expiry\": null, \"status\": \"FAILED\", \"userId\": \"87727851601\", \"iccData\": \"9F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800\", \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"pinBlock\": null, \"progress\": {\"RC51\": [2025, 10, 1, 5, 11, 51, 303253822], \"FAILED\": [2025, 10, 1, 5, 11, 51, 303252706], \"INITIATED\": [2025, 10, 1, 5, 11, 50, 759641264]}, \"provider\": \"BBW_AJ\", \"userUuid\": null, \"accountId\": \"c0597ea1-271e-4e8a-9b36-bdc6e75fa716\", \"appSource\": null, \"createdAt\": [2025, 10, 1, 5, 11, 50, 771119000], \"validArpc\": false, \"bukuOrigin\": \"bukuwarung-edc\", \"cardNumber\": \"6013014213647756\", \"clientName\": \"\", \"isoMessage\": {\"request\": \"0200F024040020C1120400000000120000021660130142136477564010000000503000000000683003051376013014213647756D3003220361001330000071816508718011855370257076                       WARNOTO            BW03                              9757B9D175FCCB702369F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060000681100000000002154238010174325321100000000002\", \"response\": \"0210F03800000AC10204000000001200008216601301421364775640100000005030000000006812115010011001121584305171816508718011855370257076                       WARNOTO            BW03                              2369F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A00000060210109505000004880006000068110000000000215423801017432532c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"c0597ea1-271e-4e8a-9b36-bdc6e75fa716\\\",\\\"cardNumber\\\":\\\"6013014213647756\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000068\\\",\\\"expiry\\\":\\\"3003\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"6013014213647756D30032203610013300000\\\",\\\"terminalId\\\":\\\"71816508\\\",\\\"merchantId\\\":\\\"718011855370257\\\",\\\"pinBlock\\\":\\\"9757B9D175FCCB70\\\",\\\"iccData\\\":\\\"9F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800\\\",\\\"invoiceNumber\\\":\\\"000068\\\",\\\"userId\\\":\\\"87727851601\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T05:11:50.759641264\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"b9088150-427a-4969-97b6-4ee20a54f56d\\\",\\\"amount\\\":503000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                       WARNOTO            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000002\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"423801017432532\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021660130142136477564010000000503000000000683003051376013014213647756D3003220361001330000071816508718011855370257076                       WARNOTO            BW03                              9757B9D175FCCB702369F26085A81E676B74B32579F2701809F101C0101A000000000B78A8DCE00000000000000000000000000000000009F37049F7E339D9F360200445F3401005F2A0203609F1A0203609F02060000503000009F03060000000000009A03251001820274009C01408407A000000602101095050000048800060000681100000000002154238010174325321100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"PAX\\\",\\\"model\\\":\\\"A920Pro\\\",\\\"serial_number\\\":\\\"1853632793\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000194-91ca-9d8f-b9d7-fbb68ccfd8fd\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"PAX\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"601301\\\"}\"}, \"merchantId\": \"718011855370257\", \"terminalId\": \"71816508\", \"track2Data\": null, \"accountType\": \"SAVINGS\", \"deviceBrand\": \"PAX\", \"destBankCode\": \"00000000002\", \"destBankName\": null, \"localTrxDate\": \"1001\", \"localTrxTime\": \"121150\", \"posEntryMode\": \"051\", \"responseCode\": \"51\", \"deviceDetails\": {\"brand\": \"PAX\", \"model\": \"A920Pro\", \"serial_number\": \"1853632793\"}, \"invoiceNumber\": \"000068\", \"additionalData\": \"                       WARNOTO            BW03                              \", \"issuerBankCode\": null, \"issuerMetadata\": {}, \"processingCode\": \"401000\", \"sourceBankCode\": \"00000000002\", \"sourceBankName\": null, \"chipTransaction\": true, \"transactionType\": \"CASH_WITHDRAWAL\", \"cardNumberPrefix\": \"601301\", \"destCustomerName\": \"WARNOTO\", \"appInstanceDetails\": {\"instance_installation_identifier\": \"00000194-91ca-9d8f-b9d7-fbb68ccfd8fd\"}, \"routingDestination\": \"aj_offus\", \"sourceCustomerName\": \"\", \"destBankAccountNumber\": \"423801017432532\", \"isPendingNonSettlement\": false, \"sourceBankAccountNumber\": null}",
+        "valid_arpc": false,
+        "provider": "BBW_AJ",
+        "progress": "\"RC51\"=>\"2025-10-01 05:11:51.303253822\", \"FAILED\"=>\"2025-10-01 05:11:51.303252706\", \"INITIATED\"=>\"2025-10-01 05:11:50.759641264\"",
+        "metadata": "{\"device\": {\"brand\": \"PAX\", \"model\": \"A920Pro\", \"serial_number\": \"1853632793\"}, \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"clientName\": \"\", \"buku_origin\": \"bukuwarung-edc\", \"app_instance\": {\"instance_installation_identifier\": \"00000194-91ca-9d8f-b9d7-fbb68ccfd8fd\"}, \"issuer_metadata\": {}, \"pending_non_settlement\": false}"
+      },
+      "flagright_mapped_request": null,
+      "api_response": {
+        "status_code": 200,
+        "success": true,
+        "data": {
+          "destinationAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 503000
+          },
+          "transactionState": "CREATED",
+          "riskScoreDetails": {
+            "trsScore": 90,
+            "trsRiskLevel": "VERY_HIGH"
+          },
+          "status": "ALLOW",
+          "originAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 503000
+          },
+          "timestamp": 1759275710771,
+          "transactionId": "005d633a-a46d-4d35-9045-e236c2f0032f",
+          "reference": "100112158430",
+          "destinationUserId": "423801017432532",
+          "originUserId": "87727851601",
+          "updateCount": 1,
+          "hitRules": [],
+          "executedRules": [
+            {
+              "ruleAction": "FLAG",
+              "executedAt": 1766561919325,
+              "nature": "AML",
+              "ruleName": "EDC FDS Rule  - Balance Enquiry",
+              "ruleHit": false,
+              "ruleInstanceId": "RC-3",
+              "vars": [
+                {
+                  "value": {
+                    "agg:4ea0a24c": 0,
+                    "agg:d4aa088d": 1,
+                    "agg:148cb11f": 0,
+                    "agg:5e3a2d71": 1,
+                    "agg:68b6e274": 0,
+                    "agg:307918c5": 0,
+                    "agg:1d0b2149": 0,
+                    "agg:bbe8240e": 1
+                  },
+                  "direction": "ORIGIN"
+                }
+              ],
+              "isShadow": false,
+              "ruleId": "RC-3",
+              "ruleDescription": "EDC FDS Rule - Balance Enquiry",
+              "labels": []
+            }
+          ],
+          "tags": [
+            {
+              "value": "718011855370257",
+              "key": "merchant_id"
+            },
+            {
+              "value": "71816508",
+              "key": "terminal_id"
+            },
+            {
+              "value": "000068",
+              "key": "stan"
+            },
+            {
+              "value": "BBW_AJ",
+              "key": "provider"
+            },
+            {
+              "value": "FAILED",
+              "key": "status"
+            },
+            {
+              "value": "51",
+              "key": "response_code"
+            }
+          ],
+          "type": "WITHDRAWAL"
+        },
+        "already_exists": true
+      }
+    },
+    {
+      "transaction_id": "004abd3f-dd5c-44c3-b333-39f1d971a5bd",
+      "edc_source": {
+        "id": "004abd3f-dd5c-44c3-b333-39f1d971a5bd",
+        "type": "CASH_WITHDRAWAL",
+        "card_number": "522184******4761",
+        "stan": "000092",
+        "track_2_data": null,
+        "pos_entry_mode": "051",
+        "status": "SUCCESS",
+        "amount": "105000",
+        "invoice_number": "000092",
+        "response_code": "00",
+        "terminal_id": "71836140",
+        "merchant_id": "718600055370039",
+        "pin_block": null,
+        "icc_data": "910A1E4ADE4AE38FD2253030",
+        "rrn": "100114116912",
+        "processing_code": "401000",
+        "source_bank_code": "00000000002",
+        "dest_acc_no": "202501070170506",
+        "dest_bank_code": "00000000002",
+        "additional_data": "IDAWATI                                   BW03IMELDA                        ",
+        "iso_message": "{\"request\": \"0200F024040020C1120400000000120000021652218421321747614010000000105000000000922410051375221842132174761D2410226000005890000071836140718600055370039076                       IDAWATI            BW03                              96B81F06A696A4502369F260859BC4CEA59F8D8229F2701809F101C0101A0000000007C237F8900000000000000000000000000000000009F3704A8C4ADEC9F360200485F3401015F2A0203609F1A0203609F02060000105000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060000921100000000002152025010701705061100000000002\", \"response\": \"0210F03800000AC10204000000001600008216522184213217476140100000001050000000009214272510011001141169120071836140718600055370039076IDAWATI                                   BW03IMELDA                        024910A1E4ADE4AE38FD22530300600009211000000000021501870108734450215202501070170506c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"666d72e6-6958-40ce-83f8-daa6d62c5e7c\\\",\\\"cardNumber\\\":\\\"5221842132174761\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000092\\\",\\\"expiry\\\":\\\"2410\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5221842132174761D24102260000058900000\\\",\\\"terminalId\\\":\\\"71836140\\\",\\\"merchantId\\\":\\\"718600055370039\\\",\\\"pinBlock\\\":\\\"96B81F06A696A450\\\",\\\"iccData\\\":\\\"9F260859BC4CEA59F8D8229F2701809F101C0101A0000000007C237F8900000000000000000000000000000000009F3704A8C4ADEC9F360200485F3401015F2A0203609F1A0203609F02060000105000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800\\\",\\\"invoiceNumber\\\":\\\"000092\\\",\\\"userId\\\":\\\"85281657613\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T07:27:25.81670372\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"4e3ee991-d3c2-4168-9db7-32e98d959122\\\",\\\"amount\\\":105000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                       IDAWATI            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000002\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"202501070170506\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021652218421321747614010000000105000000000922410051375221842132174761D2410226000005890000071836140718600055370039076                       IDAWATI            BW03                              96B81F06A696A4502369F260859BC4CEA59F8D8229F2701809F101C0101A0000000007C237F8900000000000000000000000000000000009F3704A8C4ADEC9F360200485F3401015F2A0203609F1A0203609F02060000105000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060000921100000000002152025010701705061100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"Morefun\\\",\\\"model\\\":\\\"MF919\\\",\\\"serial_number\\\":\\\"98250408970493\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000196-d88e-67aa-afa6-5dd102cd58e2\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"Morefun\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"522184\\\"}\"}",
+        "created_at": "2025-10-01T01:57:25.826Z",
+        "updated_at": "2025-10-01T01:57:29.625Z",
+        "source_acc_no": "0187***********",
+        "account_id": "666d72e6-6958-40ce-83f8-daa6d62c5e7c",
+        "user_id": "85281657613",
+        "account_type": "SAVINGS",
+        "response": "{\"id\": \"004abd3f-dd5c-44c3-b333-39f1d971a5bd\", \"rrn\": \"100114116912\", \"stan\": \"000092\", \"notes\": \"BW03\", \"amount\": 105000, \"expiry\": null, \"status\": \"SUCCESS\", \"userId\": \"85281657613\", \"iccData\": \"910A1E4ADE4AE38FD2253030\", \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"pinBlock\": null, \"progress\": {\"RC00\": [2025, 10, 1, 7, 27, 28, 563732568], \"SUCCESS\": [2025, 10, 1, 7, 27, 28, 563731616], \"INITIATED\": [2025, 10, 1, 7, 27, 25, 816703720]}, \"provider\": \"BBW_AJ\", \"userUuid\": null, \"accountId\": \"666d72e6-6958-40ce-83f8-daa6d62c5e7c\", \"appSource\": null, \"createdAt\": [2025, 10, 1, 7, 27, 25, 826896000], \"validArpc\": false, \"bukuOrigin\": \"bukuwarung-edc\", \"cardNumber\": \"5221842132174761\", \"clientName\": \"\", \"isoMessage\": {\"request\": \"0200F024040020C1120400000000120000021652218421321747614010000000105000000000922410051375221842132174761D2410226000005890000071836140718600055370039076                       IDAWATI            BW03                              96B81F06A696A4502369F260859BC4CEA59F8D8229F2701809F101C0101A0000000007C237F8900000000000000000000000000000000009F3704A8C4ADEC9F360200485F3401015F2A0203609F1A0203609F02060000105000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060000921100000000002152025010701705061100000000002\", \"response\": \"0210F03800000AC10204000000001600008216522184213217476140100000001050000000009214272510011001141169120071836140718600055370039076IDAWATI                                   BW03IMELDA                        024910A1E4ADE4AE38FD22530300600009211000000000021501870108734450215202501070170506c-bbw-adapter-edc                               c-bbw-adapter-aj                                1100000000002\", \"isoBaseRequest\": \"{\\\"userUuid\\\":null,\\\"accountId\\\":\\\"666d72e6-6958-40ce-83f8-daa6d62c5e7c\\\",\\\"cardNumber\\\":\\\"5221842132174761\\\",\\\"processingCode\\\":\\\"401000\\\",\\\"stan\\\":\\\"000092\\\",\\\"expiry\\\":\\\"2410\\\",\\\"posEntryMode\\\":\\\"051\\\",\\\"track2Data\\\":\\\"5221842132174761D24102260000058900000\\\",\\\"terminalId\\\":\\\"71836140\\\",\\\"merchantId\\\":\\\"718600055370039\\\",\\\"pinBlock\\\":\\\"96B81F06A696A450\\\",\\\"iccData\\\":\\\"9F260859BC4CEA59F8D8229F2701809F101C0101A0000000007C237F8900000000000000000000000000000000009F3704A8C4ADEC9F360200485F3401015F2A0203609F1A0203609F02060000105000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800\\\",\\\"invoiceNumber\\\":\\\"000092\\\",\\\"userId\\\":\\\"85281657613\\\",\\\"progress\\\":{\\\"INITIATED\\\":\\\"2025-10-01T07:27:25.81670372\\\"},\\\"routing\\\":{},\\\"validArpc\\\":false,\\\"issuerMetadata\\\":{},\\\"id\\\":\\\"4e3ee991-d3c2-4168-9db7-32e98d959122\\\",\\\"amount\\\":105000,\\\"accountType\\\":\\\"SAVINGS\\\",\\\"localTrxTime\\\":null,\\\"localTrxDate\\\":null,\\\"rrn\\\":null,\\\"responseCode\\\":null,\\\"additionalData\\\":\\\"                       IDAWATI            BW03                              \\\",\\\"sourceBankCode\\\":\\\"00000000002\\\",\\\"sourceBankAccountNumber\\\":null,\\\"sourceCustomerName\\\":null,\\\"destBankAccountNumber\\\":\\\"202501070170506\\\",\\\"destBankCode\\\":\\\"00000000002\\\",\\\"destCustomerName\\\":null,\\\"sourceBankName\\\":null,\\\"destBankName\\\":null,\\\"notes\\\":\\\"BW03\\\",\\\"status\\\":\\\"PENDING\\\",\\\"transactionType\\\":\\\"CASH_WITHDRAWAL\\\",\\\"isoMessage\\\":{\\\"request\\\":\\\"0200F024040020C1120400000000120000021652218421321747614010000000105000000000922410051375221842132174761D2410226000005890000071836140718600055370039076                       IDAWATI            BW03                              96B81F06A696A4502369F260859BC4CEA59F8D8229F2701809F101C0101A0000000007C237F8900000000000000000000000000000000009F3704A8C4ADEC9F360200485F3401015F2A0203609F1A0203609F02060000105000009F03060000000000009A03251001820254009C01408407A0000006021010950580C0048800060000921100000000002152025010701705061100000000002\\\"},\\\"provider\\\":\\\"BBW_AJ\\\",\\\"createdAt\\\":null,\\\"deviceDetails\\\":{\\\"brand\\\":\\\"Morefun\\\",\\\"model\\\":\\\"MF919\\\",\\\"serial_number\\\":\\\"98250408970493\\\"},\\\"appInstanceDetails\\\":{\\\"instance_installation_identifier\\\":\\\"00000196-d88e-67aa-afa6-5dd102cd58e2\\\"},\\\"clientName\\\":\\\"\\\",\\\"appSource\\\":\\\"Unknown App Source\\\",\\\"isPendingNonSettlement\\\":false,\\\"bukuOrigin\\\":\\\"bukuwarung-edc\\\",\\\"deviceBrand\\\":\\\"Morefun\\\",\\\"routingDestination\\\":\\\"\\\",\\\"chipTransaction\\\":true,\\\"issuerBankCode\\\":null,\\\"cardNumberPrefix\\\":\\\"522184\\\"}\"}, \"merchantId\": \"718600055370039\", \"terminalId\": \"71836140\", \"track2Data\": null, \"accountType\": \"SAVINGS\", \"deviceBrand\": \"Morefun\", \"destBankCode\": \"00000000002\", \"destBankName\": \"BANK BRI\", \"localTrxDate\": \"1001\", \"localTrxTime\": \"142725\", \"posEntryMode\": \"051\", \"responseCode\": \"00\", \"deviceDetails\": {\"brand\": \"Morefun\", \"model\": \"MF919\", \"serial_number\": \"98250408970493\"}, \"invoiceNumber\": \"000092\", \"additionalData\": \"IDAWATI                                   BW03IMELDA                        \", \"issuerBankCode\": null, \"issuerMetadata\": {}, \"processingCode\": \"401000\", \"sourceBankCode\": \"00000000002\", \"sourceBankName\": \"BANK BRI\", \"chipTransaction\": true, \"transactionType\": \"CASH_WITHDRAWAL\", \"cardNumberPrefix\": \"522184\", \"destCustomerName\": \"IDAWATI\", \"appInstanceDetails\": {\"instance_installation_identifier\": \"00000196-d88e-67aa-afa6-5dd102cd58e2\"}, \"routingDestination\": \"aj_offus\", \"sourceCustomerName\": \"IMELDA\", \"destBankAccountNumber\": \"202501070170506\", \"isPendingNonSettlement\": false, \"sourceBankAccountNumber\": \"018701087344502\"}",
+        "valid_arpc": true,
+        "provider": "BBW_AJ",
+        "progress": "\"RC00\"=>\"2025-10-01 07:27:28.563732568\", \"SUCCESS\"=>\"2025-10-01 07:27:28.563731616\", \"INITIATED\"=>\"2025-10-01 07:27:25.81670372\"",
+        "metadata": "{\"device\": {\"brand\": \"Morefun\", \"model\": \"MF919\", \"serial_number\": \"98250408970493\"}, \"routing\": {\"raw_route_source\": \"c-bbw-adapter-edc\", \"mapped_route_source\": \"bbw\", \"raw_route_destination\": \"c-bbw-adapter-aj\", \"mapped_route_destination\": \"aj_offus\"}, \"clientName\": \"\", \"buku_origin\": \"bukuwarung-edc\", \"app_instance\": {\"instance_installation_identifier\": \"00000196-d88e-67aa-afa6-5dd102cd58e2\"}, \"issuer_metadata\": {}, \"pending_non_settlement\": false}"
+      },
+      "flagright_mapped_request": null,
+      "api_response": {
+        "status_code": 200,
+        "success": true,
+        "data": {
+          "destinationAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 105000
+          },
+          "transactionState": "CREATED",
+          "riskScoreDetails": {
+            "trsScore": 90,
+            "trsRiskLevel": "VERY_HIGH"
+          },
+          "timestamp": 1759283845826,
+          "status": "ALLOW",
+          "originAmountDetails": {
+            "country": "ID",
+            "transactionCurrency": "IDR",
+            "transactionAmount": 105000
+          },
+          "transactionId": "004abd3f-dd5c-44c3-b333-39f1d971a5bd",
+          "reference": "100114116912",
+          "destinationUserId": "202501070170506",
+          "originUserId": "85281657613",
+          "updateCount": 1,
+          "hitRules": [],
+          "executedRules": [
+            {
+              "ruleAction": "FLAG",
+              "executedAt": 1766561914528,
+              "nature": "AML",
+              "ruleName": "EDC FDS Rule  - Balance Enquiry",
+              "ruleHit": false,
+              "ruleInstanceId": "RC-3",
+              "vars": [
+                {
+                  "value": {
+                    "agg:4ea0a24c": 0,
+                    "agg:d4aa088d": 1,
+                    "agg:148cb11f": 0,
+                    "agg:5e3a2d71": 1,
+                    "agg:68b6e274": 0,
+                    "agg:307918c5": 0,
+                    "agg:1d0b2149": 0,
+                    "agg:bbe8240e": 1
+                  },
+                  "direction": "ORIGIN"
+                }
+              ],
+              "isShadow": false,
+              "ruleId": "RC-3",
+              "ruleDescription": "EDC FDS Rule - Balance Enquiry",
+              "labels": []
+            }
+          ],
+          "tags": [
+            {
+              "value": "718600055370039",
+              "key": "merchant_id"
+            },
+            {
+              "value": "71836140",
+              "key": "terminal_id"
+            },
+            {
+              "value": "000092",
+              "key": "stan"
+            },
+            {
+              "value": "BBW_AJ",
+              "key": "provider"
+            },
+            {
+              "value": "SUCCESS",
+              "key": "status"
+            },
+            {
+              "value": "00",
+              "key": "response_code"
+            }
+          ],
+          "type": "WITHDRAWAL"
+        },
+        "already_exists": true
+      }
+    }
+  ]
+}

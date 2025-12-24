@@ -1,0 +1,365 @@
+# BukuWarung × Flagright Integration Discussion Summary
+
+> **Document Date:** December 19, 2025  
+> **Discussion Period:** December 12–19, 2025  
+> **Status:** POC In Progress
+
+---
+
+## 📋 Overview
+
+This document summarizes the technical discussion between BukuWarung engineering and product teams about integrating **Flagright**, a fraud detection platform, for **Real-Time Transaction Monitoring (RTTM)**.
+
+### Objective
+Move from reactive, batch-based fraud detection (hours of delay) to **real-time transaction decisioning** with:
+- Sub-second latency (target: <500ms for EDC/POS)
+- Synchronous allow/flag/block decisions
+- Hybrid setup combining real-time APIs and batch ingestion for historical signals
+
+---
+
+## 👥 Key Participants
+
+| Name | Role | Notes |
+|------|------|-------|
+| Pradeep Kumar | Engineering Lead | Driving the integration |
+| Ben | Product/Risk Lead | Requirements & policy decisions |
+| Mandeep | Engineering | OOO Dec 24–26 |
+| Fadri | Engineering | OOO Dec 25–29 |
+| Sansan | Support | Coordination |
+| Baran (Flagright) | CEO | Technical discussions |
+| Tom (Flagright) | Customer Success | Sandbox setup & support |
+
+---
+
+## 📅 Timeline
+
+| Date | Activity |
+|------|----------|
+| Dec 12 | Pradeep raised detailed technical questions |
+| Dec 12 | Ben provided comprehensive answers and policy decisions |
+| Dec 16 | Engineering confirmed readiness to kick off |
+| Dec 17 | POC Kickoff call with Flagright |
+| Dec 18 | API testing with sandbox credentials |
+| Dec 19 | Integration analysis across services |
+| Dec 20/23 | RFC with architecture diagram (target) |
+| Dec 23–25 | Integration work & initial transaction screening |
+
+---
+
+## 🔧 Technical Decisions
+
+### 1. User Entity
+
+#### User Type Classification
+| Merchant Type | Flagright Classification | Rationale |
+|---------------|-------------------------|-----------|
+| BukuAgen | **Business User** | Commercial activity; enables future KYB checks |
+| BukuPay | **Business User** | Same reasoning |
+
+#### Mandatory KYC Data
+The following fields **must** be sent to Flagright for each user:
+
+| Field | Status | Notes |
+|-------|--------|-------|
+| User ID (Internal) | **Mandatory** | |
+| Legal Name | **Mandatory** | |
+| Phone Number | **Mandatory** | |
+| Date of Birth | **Mandatory** | |
+| Address | **Mandatory** | |
+| National ID (NIK/KTP) | **Mandatory** | |
+| IDFy/VIDA Liveness Status | **Critical** | If available, must be passed |
+
+#### User Updates Policy
+| Field Type | Update Frequency | Reason |
+|------------|-----------------|--------|
+| Phone Number | **Real-time** | High-risk ATO indicator |
+| Address | **Real-time** | High-risk ATO indicator |
+| Name | **Real-time** | High-risk ATO indicator |
+| Other fields | Can be batched | Lower risk |
+
+#### Historical Users
+- **No immediate full database dump required**
+- Active users must be "created" in Flagright **before or during** their first monitored transaction
+- Cannot monitor transactions for user IDs that don't exist in Flagright
+
+#### User Deactivation
+- When banning/blocking a user internally → **Must update status in Flagright**
+- Status options: `BLOCKED` or `INACTIVE`
+- Ensures blocked users don't slip through future checks
+
+---
+
+### 2. Transaction Entity
+
+#### Transaction Type Mapping
+
+| BukuWarung Type | Flagright Type |
+|-----------------|----------------|
+| P2P Transfers | `TRANSFER` |
+| PPOB/Bill Payments | `PAYMENT` or `UTILITY` |
+| Top-ups (Cash In) | `DEPOSIT` |
+| Cash Out (Withdrawal) | `WITHDRAWAL` |
+
+#### Transaction ID Ownership
+> **Decision: Always use BukuWarung's Internal Transaction ID**
+
+This is **non-negotiable** for:
+- Audit trails
+- Reconciliation
+- Instant tracing of Flagright alerts to specific DB entries
+
+#### Real-time vs Batch Processing
+> **Decision: Real-time (Synchronous)**
+
+- Send transaction data **before** finalizing the transaction
+- Goal: Catch fraud in flight
+- This is the core purpose of RTTM
+
+#### Verification Response
+Expected responses from Flagright:
+
+| Response | Action |
+|----------|--------|
+| `ALLOW` | Proceed with transaction |
+| `FLAG` | Allow transaction, generate alert for Ops team |
+| `BLOCK` | Hard-block transaction, fail to user |
+
+#### Failed Transactions
+> **Decision: Yes, send failed transactions to Flagright**
+
+**Reason:** High-velocity failed transactions are signals for:
+- Account testing attacks
+- Brute-force attempts
+- Pattern analysis
+
+---
+
+### 3. Transaction Event Entity
+
+#### Event Granularity
+| Event Status | Requirement | Notes |
+|--------------|-------------|-------|
+| `COMPLETED` | **Mandatory** | Final success state |
+| `FAILED` | **Mandatory** | Final failure state |
+| `PENDING` | Optional | Only if pending >5 minutes |
+
+#### Transaction Lifecycle Management
+> **Decision: Mandatory**
+
+Must close the loop because:
+- If transaction was "Allowed" by Flagright but "Failed" at bank layer
+- Flagright needs to know to not count towards user's velocity limit
+- Data integrity is critical
+
+#### Retroactive Events
+> **Decision: Allowed**
+
+- If events are delayed (e.g., cron job runs late), send with **correct historical timestamp**
+- Data integrity takes priority
+
+---
+
+### 4. Operational Policies
+
+#### API Failure Policy (Fail-Open vs Fail-Closed)
+
+| Condition | Policy | Action |
+|-----------|--------|--------|
+| Low Value (< Rp 1,000,000) | **Fail-Open** | Allow transaction, log error |
+| High Value (> Rp 1,000,000) | **Fail-Closed** | Block, ask user to retry |
+| High Risk Flows | **Fail-Closed** | Block, ask user to retry |
+
+**Rationale:** Don't hurt GMV for small tickets, but protect against large fraudulent transactions.
+
+#### Latency Expectations
+
+| Metric | Target |
+|--------|--------|
+| Total roundtrip added to UX | < 300ms |
+| EDC/POS transactions | < 500ms |
+| Current Flagright average | ~700ms |
+
+**Optimization strategies:**
+- Deploy in AWS Jakarta
+- Keep real-time rules minimal
+- Optional: VPC tunnel (~400ms at 1K RPS, premium feature)
+- Network baseline: ~400ms (TLS + latency)
+
+#### Alerting & Monitoring
+- **Initial:** Flagright dashboard/console for Risk Ops team
+- **Future:** Webhooks to Slack/Internal Tools (Panacea)
+
+#### Data Privacy
+> ⚠️ **Pending Flagright Confirmation**
+
+Items to confirm:
+- Data residency (servers in Singapore or Indonesia?)
+- Data retention periods
+- Compliance considerations for Indonesia
+
+---
+
+## 🎯 POC Scope
+
+### Technical Scope
+- **Sandbox Integration:** Near real-time data visible in Flagright dashboard
+- **Identity Signals:** KYC / KYB / Liveness (VIDA)
+- **Transactions Covered:** EDC, PPOB, cross-product (all linked to users)
+
+### Fraud Scenarios to Test
+1. Onboarding fraud
+2. Transaction structuring
+3. Cross-product abuse
+4. Geo-velocity checks
+
+### Data Scale
+
+| Metric | Count |
+|--------|-------|
+| Production users | ~7 million |
+| POC users | ~5,000 |
+| Default backfill rate | 50 RPS |
+
+**Migration options:**
+- Batch ingestion
+- Flagright-managed backend processing (standard practice)
+
+---
+
+## 🏗️ Integration Architecture (Tentative)
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                        BukuWarung Services                       │
+├─────────────┬─────────────────┬─────────────┬──────────────────┤
+│    Auth     │   EDC Adapter   │    Janus    │   Accounting     │
+│  Service    │                 │             │                  │
+├─────────────┼─────────────────┼─────────────┼──────────────────┤
+│   User      │ Live Transaction│    KYC      │      TBD         │
+│  Creation   │ Checks + Events │   Details   │                  │
+└──────┬──────┴────────┬────────┴──────┬──────┴──────────────────┘
+       │               │               │
+       └───────────────┼───────────────┘
+                       │
+                       ▼
+              ┌─────────────────┐
+              │    Flagright    │
+              │      API        │
+              ├─────────────────┤
+              │ • User Entity   │
+              │ • Transactions  │
+              │ • Events        │
+              │ • Webhooks      │
+              └─────────────────┘
+```
+
+### Service Responsibilities
+
+| Service | Flagright Integration Role |
+|---------|---------------------------|
+| **Auth Service** | User creation in Flagright |
+| **EDC Adapter** | Live transaction checks + status event updates |
+| **Janus** | KYC details submission |
+| **Accounting** | TBD (based on integration analysis) |
+
+### API & Architecture Notes
+- Users must be created **before** transactions
+- User updates via **events**, not create endpoint (idempotency)
+- Transaction lifecycle: `Created → Processing → Cancelled/Refunded`
+- Synchronous decisions: suspend / block / flag
+- Webhooks for async actions (e.g., unsuspend)
+
+---
+
+## ✅ Action Items
+
+### Flagright Team
+| Owner | Task | Status |
+|-------|------|--------|
+| Tom | Create sandbox & share API access | 🔄 In Progress |
+| Tom | Enable rule config access for Sandy & Ben | 📋 Pending |
+
+### BukuWarung Team
+| Owner | Task | Status |
+|-------|------|--------|
+| Pradeep | Start API integration testing | 🔄 In Progress |
+| BukuWarung | Share exact prod user count (backfill planning) | 📋 Pending |
+| Risk Team | Define real-time vs async rules | 📋 Pending |
+| Engineering | Test suspend/flag/block flows | 📋 Pending |
+| Engineering | Validate webhook-based unsuspension | 📋 Pending |
+
+### Joint Activities
+- [ ] Schedule weekly POC reviews
+- [ ] Bundle and discuss [CONFIRM WITH FLAGRIGHT] items
+
+---
+
+## ❓ Items Pending Flagright Confirmation
+
+| Item | Question |
+|------|----------|
+| **Latency** | What is the average P99 latency? |
+| **Data Residency** | Are servers in Singapore or Indonesia? |
+| **Data Retention** | How long is user/transaction data stored? |
+| **Rate Limits** | Any API rate limits during peak hours? |
+| **Compliance** | Any specific considerations for Indonesia? |
+
+---
+
+## 📆 Pradeep's Execution Plan
+
+| Date | Activity | Status |
+|------|----------|--------|
+| Dec 17 | Kickoff call with Flagright | ✅ Complete |
+| Dec 18 | API testing with sandbox credentials | ✅ Complete |
+| Dec 19 | Integration analysis (Auth, EDC, Janus, Accounting) | 🔄 In Progress |
+| Dec 20/23 | RFC with system architecture diagram | 📋 Planned |
+| Dec 23–25 | Integration work + initial transaction screening | 📋 Planned |
+
+> **Disclaimer:** This plan and integration scope are based on current understanding and initial discussions. Details may evolve based on API behavior, findings during testing, and further alignment with Flagright and internal teams.
+
+---
+
+## 📚 Appendix: Original Questions Raised
+
+<details>
+<summary>Click to expand full list of questions</summary>
+
+### User Entity Questions
+1. User type classification for BukuAgen merchants
+2. Minimum KYC data requirements (mandatory vs optional)
+3. User update frequency (real-time vs batch)
+4. Historical user backfill requirements
+5. User deactivation handling
+
+### Transaction Entity Questions
+1. Transaction type mapping to Flagright categories
+2. Transaction ID ownership (internal vs Flagright-generated)
+3. Real-time vs batch transaction submission
+4. Verification response format
+5. Blocking transaction handling
+6. Failed transaction submission
+
+### Transaction Event Entity Questions
+1. Event granularity (which status changes trigger events)
+2. Mandatory vs optional event management
+3. Event timing requirements
+4. Supported transaction states
+5. Retroactive event handling
+
+### General/Operational Questions
+1. API reliability and failure handling
+2. Latency expectations
+3. Rate limits
+4. Error handling
+5. Data privacy and residency
+6. Testing environment availability
+7. Alerting and dashboard access
+8. Cost/pricing model
+
+</details>
+
+---
+
+*Document generated from Slack discussion thread dated December 12–19, 2025*
